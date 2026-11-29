@@ -1,0 +1,103 @@
+{
+  "schema": 2,
+  "date": "2026-11-30",
+  "slot": "am",
+  "generated_at": "2026-11-30T03:39:43.015861+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [
+    "美 고용보고서·ISM 지표, 韓 수출 발표(11/30~12/4 주간)"
+  ],
+  "items": [
+    {
+      "title": "[뉴욕증시 주간전망] 고용보고서와 젠슨 황의 입…반등 시험대",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uaFNMYlNvZndBRGl0bGUxM0JKSkJVMUs4U0hRY2RlUXR2eEpoU3N0Q3BUNnBkRFppRUY1ZENoei02NmVJZzNYVzFVRzFFbi1LS0tpdmRUUEYyeGRQZWItUEE1Tmx0RGRuQXZvRkRrN2o?oc=5",
+      "one_liner": "이번 주(11/30~12/4) 뉴욕증시는 고용보고서와 수출·ISM 지표, 젠슨 황 청문회 발언이 반등 지속 여부를 가를 시험대로 꼽혔다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "kr_exports"
+      ],
+      "category": "data",
+      "original_title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대 - 연합인포맥스"
+    },
+    {
+      "title": "호르무즈서 같은 선박 또 때리는 이란…\"두 달간 최소 6척\"",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LMldSM0xPYzVTQ2FoYUZpSVNGZHZVSWRUWVExZXV0Qll6Wk9jQVlVMlp4STZLWkpCdFRwTU8yNG1UU3ZISFk1ZVpEakJvOWF6Z0pUZm4xN1JnZ1RyWGxncnJ3TlVkam8?oc=5",
+      "one_liner": "이란이 호르무즈 해협에서 같은 선박을 다시 공격해 두 달간 최소 6척이 피격됐고, 유조선 2척이 기뢰 폭발로 화재가 났다는 보도가 나왔다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "호르무즈서 같은 선박 또 때리는 이란…\"두 달간 최소 6척\" - 연합뉴스TV"
+    },
+    {
+      "title": "비트코인 현물 ETF, 11월 55억달러 유출로 월간 최대 기록 경신 (원문: Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November)",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+      "one_liner": "미국 비트코인 현물 ETF에서 11월 약 55억달러가 빠져나가 6월의 종전 최대(45.1억달러)를 넘어섰다.",
+      "why_it_matters": "",
+      "confidence": 0.85,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November"
+    },
+    {
+      "title": "제이피모건 \"비트코인 투자자 항복 신호 출현\"",
+      "source": "경향게임스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HTnRTSlduMHlvVWJEQTlnQ0R1a3JXcE9BYTVGd2poUF9rUU5JY3RDekJodDFqSnBabGVQZUxLWGVxWk1YX2lGc3RFel9BSTlkMnQxT0dwQ3ROM2hrakQtNTgxSlFSUXIzdll2LQ?oc=5",
+      "one_liner": "JP모건이 비트코인 투자자들 사이에 항복(capitulation) 신호가 나타났다고 진단했다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "제이피모건, “비트코인 투자자 항복 신호 출현” - 경향게임스"
+    },
+    {
+      "title": "갤럭시디지털, 비트코인 약세장 종료 전망 철회",
+      "source": "경향게임스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NRllGZWJ4eTNYTmU5WDZZR2ZDMkR2SVVOeFo2RzAtNmhNWXJyY09iRld2QnUtXzEybkVCRnM4VnRscS1rUVBfZlpXa3c0QVBRek5rVUxydUxOaDhsQ1ZpaWRoVVRuNmJvMGhtNg?oc=5",
+      "one_liner": "갤럭시디지털이 앞서 내놓았던 비트코인 약세장 종료 전망을 철회했다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "갤럭시디지털, 비트코인 약세장 종료 전망 철회 - 경향게임스"
+    },
+    {
+      "title": "\"김용범에 자본시장 개혁 전권 주겠다\"",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5McHU3Z2t6NW9oOGkxZEV0YWxhWEtheWhrV2FrRU1sNXBGeDBJNkl0WWVuUDZuM09PM2xHQ01wZ1E5UXFESHRVXzEwM0JETVYtSlRTUEFtUUg5QQ?oc=5",
+      "one_liner": "이재명 대통령이 김용범에게 자본시장 개혁 전권을 맡기고 증안펀드도 그가 하자는 대로 하겠다고 했다는 보도가 나왔다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [
+        "kospi"
+      ],
+      "category": "policy",
+      "original_title": "\"김용범에 자본시장 개혁 전권 주겠다\" - 한국경제"
+    },
+    {
+      "title": "상장폐지 요건 완화…중기부 \"금융당국과 긴밀 협력\" (원문: 상폐 요건 완화…중기부 \"금융당국과 긴밀 협력\")",
+      "source": "newsis",
+      "url": "https://www.newsis.com/view/NISX20261129_0003887704",
+      "one_liner": "시가총액 미달 등에 적용되는 상장폐지 요건이 완화된 데 대해 중기부가 29일 금융당국과 긴밀히 협력하겠다고 밝혔다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [
+        "kospi"
+      ],
+      "category": "data",
+      "original_title": "상폐 요건 완화…중기부 \"금융당국과 긴밀 협력\""
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
