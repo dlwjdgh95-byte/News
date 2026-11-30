@@ -1,0 +1,117 @@
+{
+  "schema": 2,
+  "date": "2026-12-01",
+  "slot": "am",
+  "generated_at": "2026-12-01T03:39:36.618152+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [
+    "젠슨 황 엔비디아 CEO 미 의회 청문회 출석(12월)"
+  ],
+  "items": [
+    {
+      "title": "\"美 훈풍·증안펀드에 날았다\"…코스피, 6%대 급등해 5220선 마감",
+      "source": "newsis",
+      "url": "https://www.newsis.com/view/NISX20261130_0003889145",
+      "one_liner": "코스피가 미국 기술주 강세와 증안펀드 가동 기대감에 305.49포인트(6.21%) 급등했다.",
+      "why_it_matters": "",
+      "confidence": 0.9,
+      "indicators": [
+        "kospi"
+      ],
+      "category": "data"
+    },
+    {
+      "title": "코스피, 증안펀드 납입 소식에 6% 넘게 상승 마감...매수 사이드카",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNjB2OVN0VU54R0RkamM5WkVobnpqZGpHRnVNZDA1RmFVTnV6VkZTU0Z1bG4xeWgwNGh0dng2bGlmTThaTzdOUXVFeDk3bHc4OTF3b2ZfTkZvZUs4SHc?oc=5",
+      "one_liner": "증안펀드 납입 소식에 장 막판 외국인 매수가 몰리며 코스피가 6% 넘게 올라 매수 사이드카가 발동됐다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "net_liq",
+        "kospi"
+      ],
+      "category": "data",
+      "original_title": "코스피, 증안펀드 납입 소식에 6% 넘게 상승 마감...매수 사이드카 - YTN"
+    },
+    {
+      "title": "\"12월 코스피 탈탈 털릴 수도?\"…젠슨 황 청문회·연준 금리 인상 주목",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kbUJmU2VpNnh4WmM3dDJHaU9IOF8waXp2MnhFZWdKQ2tibFQ3bW0zdlFFSl9Wb01hZ3pZcXcycWhkS2tQTWVuR2M2MVRja2FmVnZWVnpNT1QzT2s?oc=5",
+      "one_liner": "12월 증시 변수로 젠슨 황 엔비디아 CEO의 의회 청문회와 연준 금리 인상 여부가 거론됐다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "fomc_hike",
+        "kospi"
+      ],
+      "category": "central_bank",
+      "original_title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] - KBS 뉴스"
+    },
+    {
+      "title": "이란 안보수장 \"전쟁 재개시 美데이터센터 타격…최악 대공황 시작\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yeFFsZGVIZFpDZ2FPX2llQnp4SlhwN2tfZ3h6Y21CT2pVZ3VkVUxRNDVvRFd5Uk5oSDhvSmNKQ0RJZTFmbFpPUThQS1lqdUFkOW9WWkVoenJ0VHfSAWBBVV95cUxOVm9QajdjdEZKVWxBQjlEa3N0YW1mYU1mZEZYNGRYT19kODFnejBWQ1pDRUVhOEFhdXZGb1k3Q01TVmR3bUhtdUNWUWZVd0wxc0ZhNUZ4dl8wazNpUTMtSG8?oc=5",
+      "one_liner": "이란 안보 책임자가 미국 공습 재개 시 미 데이터센터를 타격하겠다고 경고했고, 미군은 호르무즈에서 기뢰 부설 시도 이란 무인정을 파괴했다고 밝혔다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "이란 안보수장 \"전쟁 재개시 美데이터센터 타격…최악 대공황 시작\" - 연합뉴스"
+    },
+    {
+      "title": "비트코인(BTC), ETF 자금 유출 지속…2주간 34억달러 순유출",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nSkZNZU4zNkhuRER3MW5nd0ktNFMwandjMTZ0UzZzU0RRUUN1TXVfQmJheVh2eTRMRTE5NFEtcTViZG11LXl4bGdMaVk5enht?oc=5",
+      "one_liner": "비트코인 현물 ETF에서 2주간 34억달러가 순유출됐다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인(BTC), ETF 자금 유출 지속…2주간 34억달러 순유출 - 블루밍비트"
+    },
+    {
+      "title": "기술주 반등에도 비트코인은 소외…5만8366달러로 하락 (원문: Bitcoin misses tech rally as Anthropic reclaims $100)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "기술주 반등에도 비트코인은 5만8,366달러로 밀렸고, 트레이더들은 젠슨 황의 의회 출석을 기다리고 있다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Bitcoin misses tech rally as Anthropic reclaims $100"
+    },
+    {
+      "title": "톰 리의 비트마인, 암호 해독 우려 들며 이더리움 1,250만달러어치 추가 매수 (원문: Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked)",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
+      "one_liner": "비트마인 톰 리 회장은 AI가 2048비트 RSA 같은 암호를 깰 수 있다는 우려를 근거로 이더리움 1,250만달러어치를 추가 매수했다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked"
+    },
+    {
+      "title": "달러 연승세, 12월 계절적 역풍 맞나 (원문: Dollar’s Winning Streak Faces a Traditional December Challenge)",
+      "source": "yahoo",
+      "url": "https://ca.finance.yahoo.com/news/dollar-winning-streak-faces-traditional-063819805.html",
+      "one_liner": "달러 랠리가 연말 포트폴리오 리밸런싱과 얇은 유동성으로 역사적으로 약세를 보여 온 12월을 앞두고 있다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [
+        "dxy"
+      ],
+      "category": "data",
+      "original_title": "Dollar’s Winning Streak Faces a Traditional December Challenge"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
