@@ -1,0 +1,111 @@
+{
+  "schema": 2,
+  "date": "2026-12-03",
+  "slot": "am",
+  "generated_at": "2026-12-03T01:28:32.462286+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [],
+  "items": [
+    {
+      "title": "이란군 \"에너지시설 피습시 역내 모두 파괴…호르무즈 폐쇄 필요 없어\" - 뉴스1",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zYWJtVHRCcHNlbXRXS0g2OTVOZjA5cWVxWXE1MEhyaGJJeXlENXNweXNnOWhlU2NZNnJWZXgxQ0pyWm1zNWdTaXpnSnU3eUV3SktR?oc=5",
+      "one_liner": "이란군 \"에너지시설 피습시 역내 모두 파괴…호르무즈 폐쇄 필요 없어\" - 뉴스1",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "wti",
+        "brent",
+        "kr_exports"
+      ],
+      "category": "geopolitics",
+      "tags": [
+        "world"
+      ]
+    },
+    {
+      "title": "[속보] 여야, 국채 상환 5조·지방교부세 10.8조 늘려 미래기금 절충 - 한겨레",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zYVpvZFFISDlvUzYweGk2Zk4wTUFjUEk1OExNZ2tmVUluaktJQjdoQzBVMFkzWVMzZ3lqcGs0M1VUUVdWanRHXy1nM1Q4bzNBSEc5VlQweFpjWUFPeGt1ZmFxbVM3emZNY3Z4bDdCMkl6YlZu?oc=5",
+      "one_liner": "[속보] 여야, 국채 상환 5조·지방교부세 10.8조 늘려 미래기금 절충 - 한겨레",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "ust10y"
+      ],
+      "category": "policy",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "title": "루비오 국무장관 “대이란 경제 압박 효과…현시점 군사 행동 불필요” - VOA 한국어 홈페이지",
+      "source": "VOA 한국어 홈페이지",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sbjBrVjRUdG1UZmVPTDk5SDJjOHlWcnRRcXlkbkJyOFNmN096V0xRZkpwMU1DeXNUSjRtQ3RsT1pMeXhhMW0wcVhoU2RPS3dYb3NBeXpTSDNkdUhPcmg00gFiQVVfeXFMTm9BYlpMT1lBczZUemVUWmJnaTB4NXl4SUxUY081X0pHTUtiRkJfWGJBT0lVdXN5SW1sQXpPZERDOXFVTTVFdldLN3NxTV9uSnNTVGpOMnZrS2diUnh2VUx4WlE?oc=5",
+      "one_liner": "루비오 국무장관 “대이란 경제 압박 효과…현시점 군사 행동 불필요” - VOA 한국어 홈페이지",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "tags": [
+        "world"
+      ]
+    },
+    {
+      "title": "뉴욕증시, AI 관련주 매도세에 혼조 출발 - 연합뉴스",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aakRXYjVNTm5Kd3NUTE0wWWluNVVLeTU3Y0JxU2ZJRHdQYkZaQUpnNDFPVzAtVVAxTF8tcFBrWVdSMk1IcTdmQ1AxMi12OFpkNkRfNDA0MHlOelHSAWBBVV95cUxOVVNLSHV6MngyQW1hcXpkWHVQclVheEpfZlpySmV0QmYydHZ3WWFlMHJVdk5EWnA3eHVORkhXdWNfVDhBN0N6dHVyV3hyWWJRZGFSWExTcU5sRWpqYkwybUE?oc=5",
+      "one_liner": "뉴욕증시, AI 관련주 매도세에 혼조 출발 - 연합뉴스",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "vix"
+      ],
+      "category": "data",
+      "tags": [
+        "business"
+      ]
+    },
+    {
+      "title": "11월 소비자물가 2.7%↑…3개월 연속 둔화 - 대한민국 정책브리핑",
+      "source": "대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tVko4a01uRDhSWlpCRi04WVBJVGF4b2kyOVhjczBHQkcyTUNyUmpMcFBDeFQxdDhGX2ZnTzdwbllVWVU1bWgtaXNvWE4xc281RVdPTzVURUF5dVpES1lNWVRRVnJnc3poRl9jZA?oc=5",
+      "one_liner": "11월 소비자물가 2.7%↑…3개월 연속 둔화 - 대한민국 정책브리핑",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "core_yoy",
+        "core_3m",
+        "wti",
+        "brent"
+      ],
+      "category": "data",
+      "tags": [
+        "business"
+      ]
+    },
+    {
+      "title": "코스피, 외국인 ’사자’에 5거래일 연속 상승 - 연합뉴스TV",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41RTV0YzNaenpsVDZuWE4yck9qU3BDUVpCUjlSTG9Mak5RS3A4dnhpVTgtN1NqZjJiZzVONnFXYkVyY2RSRDR0R21sVGs4S3hoYlk0LS1zNEFQOXF0QjV6Vmx4cDRSbkU?oc=5",
+      "one_liner": "코스피, 외국인 ’사자’에 5거래일 연속 상승 - 연합뉴스TV",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "kospi"
+      ],
+      "category": "data",
+      "tags": [
+        "business"
+      ]
+    }
+  ],
+  "archived_count": 2,
+  "failed_sources": []
+}
