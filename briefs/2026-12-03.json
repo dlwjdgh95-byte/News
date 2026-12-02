@@ -2,110 +2,123 @@
   "schema": 2,
   "date": "2026-12-03",
   "slot": "am",
-  "generated_at": "2026-12-03T01:28:32.462286+09:00",
+  "generated_at": "2026-12-03T03:40:07.809920+09:00",
   "top_insight": [],
   "whats_changed": [],
   "themes": [],
   "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
-  "events": [],
+  "events": [
+    "美 11월 고용지표 발표(이번 주)",
+    "인도 RBI 기준금리 결정(12/5)",
+    "美 FOMC(다음 주 — 금리 인상 베팅)",
+    "메타플래닛 美 자회사 슈퍼플래닛 나스닥 상장(12/3)"
+  ],
   "items": [
     {
-      "title": "이란군 \"에너지시설 피습시 역내 모두 파괴…호르무즈 폐쇄 필요 없어\" - 뉴스1",
+      "title": "비트코인 6만 달러 밑으로…극단적 공포 속 연준 금리 인상 임박 (원문: Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms)",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
+      "one_liner": "미 국채 금리가 5%를 넘어서자 비트코인이 6만 달러 아래로 밀렸다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "fed_upper",
+        "ust10y",
+        "fomc_hike"
+      ],
+      "category": "central_bank",
+      "original_title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms"
+    },
+    {
+      "title": "금값 약세, 투자자들 미 고용지표 대기 (원문: Gold subdued as investors await US jobs data)",
+      "source": "thestar_my",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/gold-subdued-as-investors-await-us-jobs-data",
+      "one_liner": "달러 강세와 다음 주 미 금리 인상 베팅에 눌려 금값이 수요일 약세를 보였다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "fomc_hike",
+        "gold",
+        "dxy"
+      ],
+      "category": "central_bank",
+      "original_title": "Gold subdued as investors await US jobs data"
+    },
+    {
+      "title": "이란, 호르무즈 유조선 이어 예인선까지 공격…원유수송 차질 우려",
       "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zYWJtVHRCcHNlbXRXS0g2OTVOZjA5cWVxWXE1MEhyaGJJeXlENXNweXNnOWhlU2NZNnJWZXgxQ0pyWm1zNWdTaXpnSnU3eUV3SktR?oc=5",
-      "one_liner": "이란군 \"에너지시설 피습시 역내 모두 파괴…호르무즈 폐쇄 필요 없어\" - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45WnJXMkpiZVYzZzA2a3ZvX1dsZm5FMGdxdzBSckFPS2lTajkzeTVFemlSYnZ3ekxNNEpyMm8tMmVmeFQtbENTNFh2NjNYY2lSSjczMlpyczIyRzB3MGpVZkFR?oc=5",
+      "one_liner": "이란이 호르무즈 해협에서 유조선에 이어 예인선까지 공격해 원유 수송 차질 우려가 커졌다.",
       "why_it_matters": "",
-      "confidence": 0.6,
-      "indicators": [
-        "wti",
-        "brent",
-        "kr_exports"
-      ],
-      "category": "geopolitics",
-      "tags": [
-        "world"
-      ]
-    },
-    {
-      "title": "[속보] 여야, 국채 상환 5조·지방교부세 10.8조 늘려 미래기금 절충 - 한겨레",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zYVpvZFFISDlvUzYweGk2Zk4wTUFjUEk1OExNZ2tmVUluaktJQjdoQzBVMFkzWVMzZ3lqcGs0M1VUUVdWanRHXy1nM1Q4bzNBSEc5VlQweFpjWUFPeGt1ZmFxbVM3emZNY3Z4bDdCMkl6YlZu?oc=5",
-      "one_liner": "[속보] 여야, 국채 상환 5조·지방교부세 10.8조 늘려 미래기금 절충 - 한겨레",
-      "why_it_matters": "",
-      "confidence": 0.6,
-      "indicators": [
-        "ust10y"
-      ],
-      "category": "policy",
-      "tags": [
-        "general"
-      ]
-    },
-    {
-      "title": "루비오 국무장관 “대이란 경제 압박 효과…현시점 군사 행동 불필요” - VOA 한국어 홈페이지",
-      "source": "VOA 한국어 홈페이지",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sbjBrVjRUdG1UZmVPTDk5SDJjOHlWcnRRcXlkbkJyOFNmN096V0xRZkpwMU1DeXNUSjRtQ3RsT1pMeXhhMW0wcVhoU2RPS3dYb3NBeXpTSDNkdUhPcmg00gFiQVVfeXFMTm9BYlpMT1lBczZUemVUWmJnaTB4NXl4SUxUY081X0pHTUtiRkJfWGJBT0lVdXN5SW1sQXpPZERDOXFVTTVFdldLN3NxTV9uSnNTVGpOMnZrS2diUnh2VUx4WlE?oc=5",
-      "one_liner": "루비오 국무장관 “대이란 경제 압박 효과…현시점 군사 행동 불필요” - VOA 한국어 홈페이지",
-      "why_it_matters": "",
-      "confidence": 0.6,
+      "confidence": 0.75,
       "indicators": [
         "wti",
         "brent"
       ],
       "category": "geopolitics",
-      "tags": [
-        "world"
-      ]
+      "original_title": "이란, 호르무즈 유조선 이어 예인선까지 공격…원유수송 차질 우려 - 뉴스1"
     },
     {
-      "title": "뉴욕증시, AI 관련주 매도세에 혼조 출발 - 연합뉴스",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aakRXYjVNTm5Kd3NUTE0wWWluNVVLeTU3Y0JxU2ZJRHdQYkZaQUpnNDFPVzAtVVAxTF8tcFBrWVdSMk1IcTdmQ1AxMi12OFpkNkRfNDA0MHlOelHSAWBBVV95cUxOVVNLSHV6MngyQW1hcXpkWHVQclVheEpfZlpySmV0QmYydHZ3WWFlMHJVdk5EWnA3eHVORkhXdWNfVDhBN0N6dHVyV3hyWWJRZGFSWExTcU5sRWpqYkwybUE?oc=5",
-      "one_liner": "뉴욕증시, AI 관련주 매도세에 혼조 출발 - 연합뉴스",
+      "title": "브렌트유 배럴당 95달러 돌파에 BPCL 주가 3% 급락 (원문: BPCL Shares Tumble 3% as Crude Oil Crosses $95)",
+      "source": "equitypandit",
+      "url": "https://www.equitypandit.com/bpcl-shares-tumble-3-as-crude-oil-crosses-95/",
+      "one_liner": "서아시아 긴장으로 브렌트유가 배럴당 95달러를 넘자 12월 2일 BPCL 주가가 장중 3% 하락했다.",
       "why_it_matters": "",
-      "confidence": 0.6,
+      "confidence": 0.7,
       "indicators": [
-        "vix"
-      ],
-      "category": "data",
-      "tags": [
-        "business"
-      ]
-    },
-    {
-      "title": "11월 소비자물가 2.7%↑…3개월 연속 둔화 - 대한민국 정책브리핑",
-      "source": "대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tVko4a01uRDhSWlpCRi04WVBJVGF4b2kyOVhjczBHQkcyTUNyUmpMcFBDeFQxdDhGX2ZnTzdwbllVWVU1bWgtaXNvWE4xc281RVdPTzVURUF5dVpES1lNWVRRVnJnc3poRl9jZA?oc=5",
-      "one_liner": "11월 소비자물가 2.7%↑…3개월 연속 둔화 - 대한민국 정책브리핑",
-      "why_it_matters": "",
-      "confidence": 0.6,
-      "indicators": [
-        "core_yoy",
-        "core_3m",
-        "wti",
         "brent"
       ],
       "category": "data",
-      "tags": [
-        "business"
-      ]
+      "original_title": "BPCL Shares Tumble 3% as Crude Oil Crosses $95"
     },
     {
-      "title": "코스피, 외국인 ’사자’에 5거래일 연속 상승 - 연합뉴스TV",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41RTV0YzNaenpsVDZuWE4yck9qU3BDUVpCUjlSTG9Mak5RS3A4dnhpVTgtN1NqZjJiZzVONnFXYkVyY2RSRDR0R21sVGs4S3hoYlk0LS1zNEFQOXF0QjV6Vmx4cDRSbkU?oc=5",
-      "one_liner": "코스피, 외국인 ’사자’에 5거래일 연속 상승 - 연합뉴스TV",
+      "title": "\"외인 6조 폭풍매수\" 코스피, 젠슨 황·美 고용이 변수",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9USFpsWTllWWVwc0J5cnpEQ2llUF9yZU84YTMwTlptZXdfakhncjYzNE1sdFVyVjd4QWI5Ni1XakJwMnhady1XQzlsRnFOZWFXZ2M2cDA1WmtlaXdkM2NlY0xKeUFFWnZy0gFuQVVfeXFMTm1WclVtNDNxWEpkeUhzUURlTk9wQ0ZybGdvOXduemVDMHVDLXhzM2RzU29GZHhEb3lTQ2lvTmhMMnhkNWdtNDhOZzBvaDBQYW1sQWRLUTdrcnEyM2tpdjhXRmxrT2pzakdmNzVXNnc?oc=5",
+      "one_liner": "외국인 순매수 속 코스피가 5일 연속 상승했고, 미 고용지표가 변수로 꼽혔다.",
       "why_it_matters": "",
-      "confidence": 0.6,
+      "confidence": 0.65,
       "indicators": [
-        "kospi"
+        "kospi",
+        "kr_foreign"
       ],
       "category": "data",
-      "tags": [
-        "business"
-      ]
+      "original_title": "\"외인 6조 폭풍매수\" 코스피 올라탈 때?...젠슨 황·美 고용 '변수' - 머니투데이"
+    },
+    {
+      "title": "엔비디아 칩 논란에 증시 약세, 비트코인 6만 달러 아래로 추가 하락 (원문: Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "기술주 약세 출발 속 비트코인이 장중 59,165달러까지 떨어졌다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks"
+    },
+    {
+      "title": "ETF 10거래일째 자금 이탈…비트코인 '6만 달러' 베팅",
+      "source": "코인리더스",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hUFZEc0lxY19GUjluV1drNHhRZGRjNjdmWGh3amdVc0dvOUtPYXM3RzRlRDZaRzZpR0puaTFsX290b1EwUkV4YkFB?oc=5",
+      "one_liner": "비트코인 ETF에서 10거래일 연속 자금이 빠져나갔다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "ETF 10거래일째 이탈…비트코인 ‘6만 달러’ 베팅 - 코인리더스"
+    },
+    {
+      "title": "인도 중앙은행 통화정책회의 개시, 금요일 기준금리 결정 (원문: RBI MPC begins policy review; repo rate decision due Friday)",
+      "source": "thehawk_in",
+      "url": "https://www.thehawk.in/news/economy-and-business/banking/rbi-mpc-begins-policy-review-repo-rate-decision-due-friday",
+      "one_liner": "인도 중앙은행(RBI) 통화정책위원회가 3일간의 회의를 시작했고 금요일에 기준금리를 발표한다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "central_bank",
+      "original_title": "RBI MPC begins policy review; repo rate decision due Friday"
     }
   ],
-  "archived_count": 2,
+  "archived_count": 0,
   "failed_sources": []
 }
