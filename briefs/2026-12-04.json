@@ -1,0 +1,109 @@
+{
+  "schema": 2,
+  "date": "2026-12-04",
+  "slot": "am",
+  "generated_at": "2026-12-04T03:39:21.202137+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [],
+  "items": [
+    {
+      "title": "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xNmIyTUwzV1pfMXVYYmwySHRURGJ2Xy1nS2o3NklwR0Q1ZkZ6QmhPcmxvcXpJUURWUm9ubTNucl9VN2xuU0R6ODVtaDJOcDU2dFM5MjFxN3dxTUXSAWBBVV95cUxOR2NpV2FXdHh0TG5MVG1nXzZIM29zMzN5dzFodHBnT1JneHRWOUVHajdoSmNzcDBKQ3NwNG1vak9XUGNrREUwOFJITllRV2hLRUpkTUlPNU9DVVgzQl82UW0?oc=5",
+      "one_liner": "'AI가 코인 암호체계 보안을 위협한다'는 빅테크 경고에 비트코인이 11%대 급락해 5만2천달러대로 내려왔다.",
+      "why_it_matters": "",
+      "confidence": 0.85,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝' - 연합뉴스"
+    },
+    {
+      "title": "비트코인, 5만700달러 저점에서 8% 반등 (원문: Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "목요일 월가 개장 후 매도 압력이 누그러지며 BTC/USD가 5만700달러 저점에서 5만5천달러로 복귀했다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [],
+      "category": "data",
+      "original_title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels"
+    },
+    {
+      "title": "비트코인, 어느 시스템이 위험한지 밝히지 않은 암호기술 경고에 하락 (원문: Bitcoin slid on a cryptography warning that never said which systems were at risk)",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "one_liner": "암호학자·업계 인사들은 블록체인 자산에 당장의 위협은 없다며 목요일 매도세를 과잉 반응으로 봤다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Bitcoin slid on a cryptography warning that never said which systems were at risk"
+    },
+    {
+      "title": "트럼프 미디어, 비트코인 담보대출 조건 공개…매도세에 담보 압박 (원문: Trump Media reveals Bitcoin loan terms as sell-off pressures collateral)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "트럼프 미디어가 비트코인 담보 대출의 대주로 코인베이스와 블록체인닷컴을 공개했다. 매도세로 담보 가치가 압박받는 가운데 나온 공시다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral"
+    },
+    {
+      "title": "사토시 시대 비트코인 움직여…시장 패닉 속 가장 오래된 휴면 코인 이동 (원문: Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics)",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+      "one_liner": "4,700만 달러어치 초기 채굴 보상 코인이 목요일 이동했고, 갤럭시 리서치는 지갑들 사이의 공통 연결고리를 찾았다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics"
+    },
+    {
+      "title": "미·이란 교전 최고조…민주당, 전쟁 예산 차단 놓고 고심",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51cmZWOGZCam01RFJwdDg3VjJrZHdIWEJERzJ0ZTM2ZzNUY3NwQXplY3hCendGdVpFZXJWLVd1U1BPdjFtcnNGR05MVk1GV21VYWR5bElRTzA0b2pDWGFqRlk1TVhOZ3FJWDVQR1JfZw?oc=5",
+      "one_liner": "호르무즈 충돌이 여름 이후 최고조로 치닫는 가운데 미 민주당이 전쟁 예산 차단 여부를 고심하고 있다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "미·이란 교전 ‘최고조’ 치닫는데…민주당, 전쟁 예산 차단 놓고 고심 - 한겨레"
+    },
+    {
+      "title": "이란군 \"자국 에너지 인프라 공격 시 역내 모든 기반시설 파괴\"",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mM0RacGJ6aVVQVEt6dTFMSTd3TURjNjIwZWY1Um44LW5VRmJEV3RUbldrZzh1dUhiRmZNVmYwNmxCanhhSGRleklIN2hXUS01QXZOZllJN2UzVVBjd2gwYU1VU2Y2TnRFV0VJTzRuMnk?oc=5",
+      "one_liner": "이란군이 걸프 에너지 시설을 겨냥해 자국 시설이 피격되면 역내 기반시설 전체를 보복하겠다고 경고했다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "이란군 \"자국 에너지 인프라 공격 시 역내 모든 기반 시설 파괴\" - 연합인포맥스"
+    },
+    {
+      "title": "CFTC, 예측시장 수용하며 개인투자자 보호 방안 제안 (원문: CFTC proposes new protections for retail investors as it embraces prediction markets)",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+      "one_liner": "기관만 상대해 온 미 파생상품 규제기관 CFTC가 예측시장을 받아들이며 일반 투자자 보호 규정을 제안했다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "policy",
+      "original_title": "CFTC proposes new protections for retail investors as it embraces prediction markets"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
