@@ -1,0 +1,118 @@
+{
+  "schema": 2,
+  "date": "2026-12-05",
+  "slot": "am",
+  "generated_at": "2026-12-05T03:38:49.330073+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [
+    "美 FOMC 금리 결정(다음 주)",
+    "美 의회 임시 예산안 셧다운 시한(12/11)"
+  ],
+  "items": [
+    {
+      "title": "미 국채가, 11월 고용 '쇼크'·AI 불안에 강세",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93RkUwYnpRYnNzUjJ5aHlaQkxpT0pqQ3VCWkRiRkJDMFlkeC1CX3BhSVA3Um5kWlZndGowcUdNNWlXb0ZjTU14M0ZxdUJOdF92YUpGYjhPRzJrVGhmUmk5S2dwZkNFckRXcEZ2WGo5SVDSAXRBVV95cUxQNjhFSGtwemM2azJIOE5oMjFtampodXZUeHl0UG40bXVaME1NaW9vYjZyOUdlWFBET1JNczFFOW45d3RkY2hjN1JQTlJJVUdjenpzR1lNZG41bFFCYTBGMHJsMm10cXFfUFpGbTFnY2lmcDd4Sg?oc=5",
+      "one_liner": "미국 11월 비농업 고용이 예상 밖 6천 명 감소했지만 실업률은 하락했고, 국채가는 강세를 보였다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "ust10y",
+        "fomc_hike",
+        "claims"
+      ],
+      "category": "central_bank",
+      "original_title": "미 국채가, 11월 고용 '쇼크'·AI 불안에 강세 - 연합인포맥스"
+    },
+    {
+      "title": "미국 11월 일자리 6천 개 감소…연준 결정 앞둬 (원문: US economy loses 6,000 jobs in November ahead of Fed rate decision)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "미국 경제가 11월 일자리 6천 개를 잃었지만 트레이더들은 여전히 연준의 다음 주 금리 인상을 예상한다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "fed_upper",
+        "fomc_hike"
+      ],
+      "category": "central_bank",
+      "original_title": "US economy loses 6,000 jobs in November ahead of Fed rate decision"
+    },
+    {
+      "title": "인도 중앙은행 금리 인상 후 센섹스 1% 상승 (원문: Market rallies after RBI rate hike Sensex jumps 1 pc)",
+      "source": "dailyworld_in",
+      "url": "https://dailyworld.in/business/market-rallies-after-rbi-rate-hike-sensex-jumps-1-pc-707957.html",
+      "one_liner": "인도 중앙은행(RBI) 통화정책위원회의 금리 인상 결정 뒤 금요일 인도 증시가 급반등했다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "central_bank",
+      "original_title": "Market rallies after RBI rate hike Sensex jumps 1 pc"
+    },
+    {
+      "title": "비트코인, 2년여 만에 5만 달러 선으로…1년 새 60% 넘게 폭락",
+      "source": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXTzdSVWwwRTh4WWcyWlJfV1BBV3l5bGlfN1V6YjhoRUlqTGVieEI4M0NZLXlrMXVBUzNVM1E4T2g0SjZtYnZWdUlIbm9PNGloTWNvVUcyYVdRZw?oc=5",
+      "one_liner": "비트코인이 2년여 만에 5만 달러 선까지 내려와 1년 새 60% 넘게 떨어졌다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인, 2년여 만에 5만 달러 선으로…1년 새 60% 넘게 폭락 - 파이낸셜뉴스"
+    },
+    {
+      "title": "암호화 경보에 비트코인 급락, 엔비디아도 하락 (원문: Bitcoin slides after encryption alert, Nvidia dips as CEO grilled)",
+      "source": "hurriyetdailynews",
+      "url": "https://www.hurriyetdailynews.com/bitcoin-slides-after-encryption-alert-nvidia-dips-as-ceo-grilled-230142",
+      "one_liner": "미 안보기관이 암호화 체계 업그레이드를 권고한 12월 3일 비트코인이 12% 넘게 급락했다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [
+        "vix"
+      ],
+      "category": "data",
+      "original_title": "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled"
+    },
+    {
+      "title": "스탠다드차타드, 비트코인 2030년 목표가 25만달러로 하향…양자컴퓨터 위험 반영",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1eE5ha1hVOXhQRE5TM0VqOWNJTTIyS01tY1EwcGVCZXJJSHcwYl9tTjhKVHFFVHIwZmQ1eWd3Mm5EMHVZaTQ1cVNOcEtPVkJt?oc=5",
+      "one_liner": "스탠다드차타드가 양자컴퓨터 위험을 반영해 비트코인 2030년 목표가를 25만 달러로 낮췄다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "스탠다드차타드, 비트코인 2030년 목표가 25만달러로 하향…양자컴퓨터 위험 반영 - 블루밍비트"
+    },
+    {
+      "title": "Monness, 비트코인발 급락 후 Strategy 투자의견 '중립'으로 상향",
+      "source": "Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoR0lieHJBSGxTeEZfdTJtQk5uTHZETmtTeEJLdWxLRFFpZGl0Si1oZTdtN2JBWElXb3d0LWh6dFV3YXhIR3RqLWVoUzJIRnVpSVV6WmZSc1gxZ1RoZFZ1OE1FRU9FcFJJajQ1ekdwOE54ZmI5?oc=5",
+      "one_liner": "Monness가 비트코인발 급락 뒤 Strategy 투자의견을 '중립'으로 올렸다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Monness, 비트코인발 급락 후 Strategy 투자의견 ‘중립’으로 상향 - Investing.com 한국어"
+    },
+    {
+      "title": "美 해상봉쇄 속 이란, 유라시아 정상회의 개최…육로교역에 사활",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSHIzYTNXZ3dMNWdQVHljWG1EM0wyNk5SeDlNblJObHRoX3puLU1Ga2EwSTVybi1wOXd6R2NuNnFITWp3MTdMbEJuUUQyRkpQSnJ0ZFRxRVNhWlXSAWBBVV95cUxPSG5YcG5KMzJnSERJT1A5TmNUc0dJeTZJeU5xNnVxTDA0M0I3MW40NWRyWnF1S01DM0JrTVpfd0l1T1pWZFMwUVRwWUhibXMtLUNqSnJDcUN5YW00ZkhhcFY?oc=5",
+      "one_liner": "미국의 해상봉쇄 속에 이란이 육로 교역 확대를 위한 유라시아 정상회의를 열었다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "美 해상봉쇄 속 이란, 유라시아 정상회의 개최…육로교역에 사활 - 연합뉴스"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
