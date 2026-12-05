@@ -1,0 +1,109 @@
+{
+  "schema": 2,
+  "date": "2026-12-06",
+  "slot": "am",
+  "generated_at": "2026-12-06T03:38:30.990403+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [],
+  "items": [
+    {
+      "title": "비트코인, 한때 4만 달러선도 '위태'…2024년 1월 이후 최저",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CcXRRYTZWSXJWWUtVaWdpdDhHNm9YbTYwVWIzN0FFRG5mUm5lNEhETW01X2oxcWRUN0NkbzUySF93WDR4c2NMb1pnZjFvM2JCSVVyWEY5RGJueF9G?oc=5",
+      "one_liner": "비트코인이 한때 4만 달러선까지 위협받으며 2024년 1월 이후 최저 수준으로 떨어졌다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인, 한때 4만 달러선도 '위태'…2024년 1월 이후 최저 - 뉴스핌"
+    },
+    {
+      "title": "OpenAI·앤트로픽이 암호 위협 진화하자 비트코인 4만4,600달러로 반등 (원문: Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat)",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "one_liner": "OpenAI 연구진이 암호 체계 위협을 축소 해명한 뒤 비트코인이 4만4,600달러로 반등했다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat"
+    },
+    {
+      "title": "\"오만만 UAE 앞바다서 유조선 잇단 피격\"",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nc2JwQnVKQWY0TnN2WlFreHpDM0xfbGt2Zm9BMVhJYXo2LVYwakNlelFTY1ZydGJuYTE4VVBvVVRuaFRMN1VKbUp3OTFxVUswY0xzMlpQRzdsRlVHdjVLbld2RUtPY0k?oc=5",
+      "one_liner": "호르무즈 인근 오만만 UAE 앞바다에서 유조선들이 미확인 발사체에 잇따라 피격됐다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "data",
+      "original_title": "\"오만만 UAE 앞바다서 유조선 잇단 피격\" - 연합뉴스TV"
+    },
+    {
+      "title": "호르무즈 인근 미 전투기 추락…이란군 \"미군 오인 사격\" 주장",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWElsN1RacWNFekI2MFJBQXZVNFlfMzk5bGZGY29tLXVSYkxqNEFQN0lUUmZNajA5RXpwYkZuNEstNnQ2b2VIcGRYbC1ZS1BNVktjNkI1ZTRDLVFuZUR2cXhPQUk2b243d3k2MkVEMVBleUdCV19BemFqUG5nZDJ0ZU1R?oc=5",
+      "one_liner": "호르무즈 인근에서 미 F-16이 추락했고 이란군은 미군 오인 사격, 일부는 이란 격추라 주장이 엇갈린다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "호르무즈 인근 미 전투기 추락…이란군 “미군 오인 사격” 주장 - 한겨레"
+    },
+    {
+      "title": "블랙록 ETF 2조 5,500억 썰물…비트코인 4만 달러대로",
+      "source": "코인리더스",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE94SUs5UTEzVS1mYjJBendTaTFSVGg2SExsRDEzZzI3Q2x6ek5NTlo5Nk9TM1NnUXBsLXZja3VHenJFeFJ3R1VuSE53?oc=5",
+      "one_liner": "블랙록 비트코인 ETF에서 2조 5,500억 원 규모 자금이 빠지며 비트코인이 4만 달러대로 내려앉았다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "블랙록 ETF 2조 5,500억 썰물…비트코인 4만 달러대로 - 코인리더스"
+    },
+    {
+      "title": "\"비트코인 풋옵션 비용, FTX 사태 이후 최고\"",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PM0dXMkJ2UDN6Umd3alRrWEZwdGp5RGpzWW13RTZtSnVQMHluT0xFZm5zVHlBNVBRbzBLRDFaeHRrWEJscF9oRmNjM09WOG54?oc=5",
+      "one_liner": "비트코인 풋옵션 비용이 FTX 사태 이후 최고 수준으로 올랐다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "\"비트코인 풋옵션 비용, FTX 사태 이후 최고\" - 블루밍비트"
+    },
+    {
+      "title": "이란, 리알 약세 속 암호화폐 거래소 8곳 은행 인출 제한 (원문: Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar)",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "one_liner": "이란이 연간 물가 80%, 리알 달러당 300만 돌파 속에 암호화폐 거래소 8곳의 은행 인출을 제한했다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "geopolitics",
+      "original_title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar"
+    },
+    {
+      "title": "비트코인 급락에도 달러-원 연저점…'달러 현금화'가 변수",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Cc2ZZV0xVWGZuNHpvRGxMSmw5bl9EcF9RelVoQmpIV2RNMWdQTkhxdjF2NTNfMFRhT2NSNDhKRHJUQlZfRUNLUWZ2V2pHYk9uRUVucUctTmk2WkxNOVphcmpWaUhGRF9PU2E5cEVJRE0?oc=5",
+      "one_liner": "비트코인 급락에도 달러-원 환율은 연저점을 기록했고 달러 현금화 여부가 변수로 꼽힌다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 급락에도 달러-원 연저점…'달러 현금화'가 변수 - 연합인포맥스"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
