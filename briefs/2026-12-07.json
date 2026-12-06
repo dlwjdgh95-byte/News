@@ -1,0 +1,111 @@
+{
+  "schema": 2,
+  "date": "2026-12-07",
+  "slot": "am",
+  "generated_at": "2026-12-07T03:38:46.625669+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [
+    "인베스코 갤럭시 비트코인·이더리움 ETF 상장기준 변경 SEC 의견 접수 마감(12/10)"
+  ],
+  "items": [
+    {
+      "title": "양자컴 암호 무력화 공포에… 비트코인 한달새 반토막",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUUpRR3pqZFRyalBScGp2LXVLMEdQUWItLTNWcldFc1lIZDlDWUJNZkNrUElVcUFsMHpnV1RvQlhDcHEzWE9VX0xjQ0pXYkU0anV1eFpZTkhObk5kWjRiMXBhZk4xTVJhUHhQemNUWmZFMnNJX3liczJPY3dwSGJyeUdCdDNBMmlw?oc=5",
+      "one_liner": "양자컴퓨터가 암호를 무력화할 수 있다는 공포에 비트코인 가격이 한 달 새 반토막 났다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "양자컴 암호 무력화 공포에… 비트코인 한달새 반토막 - 조선일보"
+    },
+    {
+      "title": "비트코인 공포지수 BVIV, FTX 붕괴 당시 고점 넘어 사상 최고 (원문: Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse)",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "one_liner": "양자 보안 우려발 패닉 매도와 강제 청산 속에 비트코인 변동성 지수 BVIV가 사상 최고치를 기록했다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [],
+      "category": "data",
+      "original_title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse"
+    },
+    {
+      "title": "이더리움재단, BN254 곡선 결함 지적…토네이도 캐시 이용자에 '차분한' 출금 권고 (원문: Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw)",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "one_liner": "이더리움재단이 토네이도 캐시 등 프라이버시 도구가 쓰는 BN254 곡선이 양자 공격이 아니어도 안전하지 않다고 밝혔다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw"
+    },
+    {
+      "title": "CIA 국장 \"해상 봉쇄로 이란 원유 수출 이달 말께 끊길 것\"",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5uYkRYUm02ZmJsOVJEWllCeXAtOEJpYkFtVnJOQ3JXSjdMT014Sl9QLVlGZnZ0eXY3NXdYU0dselBiSVpvU1VucmRNTmFSQWRuUkJvX0lJVkdNWkZZMzFWdnpn?oc=5",
+      "one_liner": "미 CIA 국장이 해상 봉쇄로 이란 원유 수출이 이달 말께 끊길 것이라며 경제 압박 효과를 자신했다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "\"이란 수출품 이제 테러만 남을 것\"…CIA국장, 경제 압박 효과 자신 - 뉴스1"
+    },
+    {
+      "title": "F-16 추락한 호르무즈 해협서 미·이란 '조용한 전투'",
+      "source": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LUEp0eUlqSks3RHBETE5YOHZsTmhUcXlFQWlBZEJGMDZtMmpxR0g3WWx3ZzFKTkZSRWtXakNWRThla2Z1T016bHo5d0U4aVF0TmJSc2Z5NFlKdGNsOXJ1Ny1RSm9lVlRIb3dVVXcxZVJDZmFm0gF0QVVfeXFMUGZ1dERkN2RZS3Y1cXctSGJmVFpLN1dvMUpIaVhmZjBqVGZXUlFGVGw0NlRWbS1oU3FPcF84VmtZc0toem1RY2ZsWHhma19EMW9FSFFsOUVZU0F1Y1FKWnhSbU83MUk5MmtJY0wtS2xSMW1iR2Y?oc=5",
+      "one_liner": "전면전은 멈췄지만 호르무즈 해협에서 미군이 이란 무인 수상정 2척을 파괴하는 등 교전이 이어지고 있다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "F-16 추락한 호르무즈 해협선 미·이란 '조용한 전투' - MBC 뉴스"
+    },
+    {
+      "title": "비트코인 반등 중 머스크 \"True\"…4만5천달러 돌파",
+      "source": "매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CdHRYbms5WmY5dUNZMnNVWXlqc0ZHczF5bWhIYTBZanpIUEl6Rm9oZEJjZENwYjEtelU3dXpnWW56N1A2UEZsb3piM3lVblpEODE0REppbzhmaDdHWlRKQS1n?oc=5",
+      "one_liner": "'비트코인은 극도로 안전하다'는 게시글에 일론 머스크가 동의한 가운데 비트코인이 반등해 4만5천달러를 돌파했다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 반등 도중 일론 머스크의 한마디 \"True\"…4만5천달러 돌파 - 매일신문"
+    },
+    {
+      "title": "인베스코 갤럭시 비트코인·이더리움 ETF 상장기준 변경…SEC 의견 접수 10일까지",
+      "source": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yZm1oZ3A2SFdvRHVyajl0U0ctbzNJb095TUNJcGlnZm9rbERXeHFmWUJlMDFuVlNRSnhxSTFqYjRib3pBaHd1bTRwcjNMMFBod0F6TGZyazZRT3hqa3c0Uk9fQ1Q3UQ?oc=5",
+      "one_liner": "인베스코 갤럭시 비트코인·이더리움 ETF의 상장기준 변경안에 대해 SEC가 10일까지 의견을 받는다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "policy",
+      "original_title": "인베스코 갤럭시 비트코인·이더리움 ETF 상장기준 변경…SEC 의견 접수 10일까지 - 제민일보"
+    },
+    {
+      "title": "a16z 투자 프로젝트 \"노트북으로 지금 비트코인을 양자 공격에서 보호 가능\" (원문: This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop)",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+      "one_liner": "에스프레소 시스템즈가 비트코인 보유자가 미래 양자 공격에 대비해 코인을 잠글 수 있다는 실험적 방법을 공개했다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
