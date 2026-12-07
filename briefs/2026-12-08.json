@@ -1,0 +1,114 @@
+{
+  "schema": 2,
+  "date": "2026-12-08",
+  "slot": "am",
+  "generated_at": "2026-12-08T03:39:01.567730+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [
+    "美 FOMC 금리 결정(이번 주)",
+    "美 연방정부 셧다운 시한(D-5 보도)"
+  ],
+  "items": [
+    {
+      "title": "연준 금리 결정 앞두고 엔화 약세…개입 위험 주목 (원문: Japanese Yen weakens ahead of Fed rate decision, intervention risks in focus)",
+      "source": "fxstreet",
+      "url": "https://www.fxstreet.com/news/japanese-yen-weakens-ahead-of-fed-rate-decision-intervention-risks-in-focus-202612070636",
+      "one_liner": "월요일 유럽 장 초반 USD/JPY가 160.80 부근까지 올랐다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "dxy"
+      ],
+      "category": "central_bank",
+      "original_title": "Japanese Yen weakens ahead of Fed rate decision, intervention risks in focus"
+    },
+    {
+      "title": "美 해상 봉쇄에 '물가 100%' 직격탄 맞은 이란",
+      "source": "서울신문",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDh5bW1adXFKTVRwdVN2bjl3SlBtUlFrcHFpM1ZXSm9oTk8wTHJpWkZaaEk2OWpjWDVqb0dNcXh0SE1tb3RaTTJjVHNPUUl6SjlCdkphcC1XNTRKbXh5NWxDUHQ2M2ZWUGRkbmxVN1g1eEV3TlBJbkhYSjRFT0lrUjRnLXVMQQ?oc=5",
+      "one_liner": "미국의 해상 봉쇄로 이란의 원유 수출이 말라붙고 물가가 급등했다는 보도다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "“원유 마지막 한 방울까지 말랐다”…美 해상 봉쇄에 ‘물가 100%’ 직격탄 맞은 이란 [밀리터리노트] - 서울신문"
+    },
+    {
+      "title": "미군 \"오만만서 '이란 봉쇄 위반' 유조선 1척 무력화\"",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iZm1KMUkyUnVNR0h2TGc2emlpanJWZXNZaFJtYTdnaEpwc0hrRk43WEpyemwzZ0lvb2d6N1Q0UHc5YVYxbk1pZFlCRzRmV0Fhc3dxelVmYm5KTWVHLVY3ZlJvMjU0Y3M?oc=5",
+      "one_liner": "미 중부사령부가 대이란 해상 봉쇄를 돌파하려던 유조선 1척을 오만만에서 무력화했다고 밝혔다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "미군 “오만만서 ’이란 봉쇄 위반’ 유조선 1척 무력화“ - 연합뉴스TV"
+    },
+    {
+      "title": "비트코인 급락에 2021년 이후 최대 청산…손실 기록 경신 (원문: Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records)",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
+      "one_liner": "토요일과 일요일 각각 선물 청산이 56억 달러에 달했고 손실 상태 공급량이 사상 최대로 늘었다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records"
+    },
+    {
+      "title": "비트코인 반등, 크립토 공포 지수는 사상 최고 (원문: Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?)",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
+      "one_liner": "비트코인이 약 3년 만의 저점에서 반등했지만 시장 공포는 사상 최고 수준이다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "central_bank",
+      "original_title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?"
+    },
+    {
+      "title": "비트코인, 9주 연속 하락으로 2022년 기록과 동률…4만8천 달러 선",
+      "source": "Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZWl0TWpZNE9pdHhheGdpakpfaEtPbmxmU1pFa3JuNWI5TlBWbkxkaE9JeTdpUTJRM1lreklRM21XZU4zaFdHOGVuUHBwREpmWk8xOTczX0pjVnhtRlZhSWRMMkstaHNEMzBFTlc0QXNRZEJvM3FPbURzdWJyWVlBNXc2T0xWbGh4SGUycTQ4MXFjWkdMcE5mMkpXeU9ORl94Y3MzZ3JHbmZhQXVlNjlwQ3FPM1pDWW5COXZ1UjVpVHJrQ2RwYlFiVHRpZGxzWFY2dDU5c21CSnhrckUyaTFlenNkYXJaRHVLVkMyLTVuZnZwUjhFVUI0bA?oc=5",
+      "one_liner": "비트코인이 9주 연속 하락하며 4만 8천 달러 선을 기록했다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 가격, 9주 연속 하락 끝에 4만 8천 달러 선을 기록하며 2022년 기록과 동률을 이뤘다 - Bitcoin News"
+    },
+    {
+      "title": "비트코인 장기 보유자, 사흘간 9만9000개 거래소 입금…2011년 이후 최대",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBMEo5MXFTSjQzZFpuLVRTaG5IRHZMSjQyS1RZb0h0aW5qd1hBOGdRNXVWTUpVX25KR0Fsb0tGVlA4cDBrRHlXekJNMV93cU5V?oc=5",
+      "one_liner": "장기 보유자가 사흘 동안 비트코인 9만 9천 개를 거래소에 입금해 2011년 이후 최대 규모를 기록했다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 장기 보유자, 사흘간 9만9000개 거래소 입금…2011년 이후 최대 - 블루밍비트"
+    },
+    {
+      "title": "블랙록·코인베이스·갤럭시, 비트코인 양자 방어 계획 지원 (원문: BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan)",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+      "one_liner": "비트코인 보안 컨소시엄이 포스트 양자 서명 도입 계획에 자금·검토·테스트를 지원하기로 했다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
