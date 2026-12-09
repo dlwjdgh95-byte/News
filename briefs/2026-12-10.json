@@ -1,0 +1,111 @@
+{
+  "schema": 2,
+  "date": "2026-12-10",
+  "slot": "am",
+  "generated_at": "2026-12-10T03:38:42.020070+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [
+    "美 FOMC 금리 결정(이번 주)",
+    "美 GENIUS법 스테이블코인 규칙 법정 기한(1/18)"
+  ],
+  "items": [
+    {
+      "title": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\"",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UUXFpaC1DZEVULVZwb01rTnBRbFVmd09fd1JLMEh2bnJUZjFpWWdLUTJmYWVtZHE3MGo1ZVhXV2p3LVdaSjhIZVhtUzJUV2Zxa1hGMU1WQVpBMDNjUnJNNmFUQkdtQUd60gFuQVVfeXFMT1AxejlqNEFzMVB6OV8zVy1hamxQUUNlZ0lnWmI4TVZYZUxIZjZ1aTFhcXdQcnc0U1c0Z0N4OXIxSEN3MHB2eUF5QThuM2QyMGZKQmZIQlo0cjJFcVYxREc0VTVRM2QzM2Z5Z1B2aEE?oc=5",
+      "one_liner": "FOMC를 앞두고 금리 인상 전망이 확산하는 가운데 트럼프가 연준을 겨냥해 미국이 세계 최저 금리여야 한다고 압박했다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "fed_upper",
+        "fomc_hike"
+      ],
+      "category": "central_bank",
+      "original_title": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\" - 머니투데이"
+    },
+    {
+      "title": "韓 3분기 GDP 1.1% 성장·속보치 0.1%p 상향…GNI 3.8%↑",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QU2RvSUlfajNWRk1nVlRWZE10WFJfMVNieGlaX2k0QnR1aWdNOUJCRnl4TDRiR3ZpNlhXZjFlUUNsRG5BM3VkREg0eEFkNTRSdUNIQmZsNUduQUE4eHRoaVM0a21LSDRWSENNQkVod3I?oc=5",
+      "one_liner": "한국 3분기 GDP 잠정치가 1.1% 성장으로 속보치보다 0.1%p 올랐고 GNI는 3.8% 늘었다.",
+      "why_it_matters": "",
+      "confidence": 0.85,
+      "indicators": [],
+      "category": "data",
+      "original_title": "韓 3분기 GDP 1.1% 성장·속보치 0.1%p 상향…GNI 3.8%↑(종합) - 연합인포맥스"
+    },
+    {
+      "title": "비트코인, 연준 금리 결정 앞두고 5만 달러 회복 (원문: Bitcoin reclaims $50K as markets await Fed rate decision)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "비트코인이 주말 저점에서 1만 달러 반등해 5만 달러를 되찾았고, 시장은 연준 금리 결정을 기다리고 있다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "fed_upper"
+      ],
+      "category": "central_bank",
+      "original_title": "Bitcoin reclaims $50K as markets await Fed rate decision"
+    },
+    {
+      "title": "美 OCC·재무부, GENIUS법 스테이블코인 불법금융 통제 규칙 마무리 (원문: U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls)",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
+      "one_liner": "OCC 청장은 재무부와 함께 1월 18일 법정 기한 전에 GENIUS법 스테이블코인 불법금융 통제 규칙을 마무리하겠다고 밝혔다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "policy",
+      "original_title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls"
+    },
+    {
+      "title": "비트코인·이더리움 양자 내성 경쟁, 2027년 본격화 전망 (원문: Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect)",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
+      "one_liner": "이더리움 연구진은 2027년 지갑 업그레이드를 목표로 하는 반면 비트코인의 일정은 불확실하다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect"
+    },
+    {
+      "title": "구글 \"양자컴퓨터 13대 연결하면 비트코인 키 21초에 해독 가능\"…단 조건부 (원문: Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If)",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+      "one_liner": "구글 연구진은 네트워크로 연결한 양자컴퓨터가 거래 확정 전에 비트코인 암호를 깰 수 있다고 추정했지만 전제 조건이 붙었다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If"
+    },
+    {
+      "title": "美 상원 국방수권법안, 예측시장·디지털 달러 규제 강화 (원문: Prediction markets, digital dollar face new curbs in Senate defense bill)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "법안은 군·정보기관 인력의 예측시장 내부자 거래를 제한하고 CBDC 금지를 2031년까지 연장한다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "data",
+      "original_title": "Prediction markets, digital dollar face new curbs in Senate defense bill"
+    },
+    {
+      "title": "K33 \"비트코인 사이클 저점 가능성 커져…현물 수요 뒷받침\"",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55UVhKZy1TeGU2OU5rQi1CaVhVMlhxb3QtNHZTMVdzWlAzWnFzNGdmbDEtVDlEOUdOaEV1Y29oaGREdEJiWW1ZeDg4NkJtRVdI?oc=5",
+      "one_liner": "K33은 현물 수요가 받쳐 비트코인 사이클 저점 가능성이 커졌다고 봤다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "K33 \"비트코인 사이클 저점 가능성 커져…현물 수요 뒷받침\" - 블루밍비트"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
