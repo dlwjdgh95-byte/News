@@ -1,0 +1,117 @@
+{
+  "schema": 2,
+  "date": "2026-12-12",
+  "slot": "am",
+  "generated_at": "2026-12-12T03:33:39.547740+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [],
+  "items": [
+    {
+      "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKbjkyT25EWENIMFJFRjY1cnJWU3NtRmNnMkl5NnF0LVFTbTNOTGhfUEdmMmxteHlCWG5PM1QtVS1ESll5ZzMwSTVXWmJ2UEMwRGFkVDR2WWRySHc?oc=5",
+      "one_liner": "미국 긴축 우려와 AI 투자 불안에 코스피가 5% 급락해 5천 선에 겨우 걸쳤다.",
+      "why_it_matters": "",
+      "confidence": 0.85,
+      "indicators": [
+        "kospi"
+      ],
+      "category": "data",
+      "original_title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안 - KBS 뉴스"
+    },
+    {
+      "title": "머스크 \"데이터센터 부채 위기 이미 왔다\"…연준 매파 충격 속 AI 생태계 위축 경고",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93TFNHeDAxQmZpSzBUeGxNV1VBdG16cGdHT3JvRWV3dmlkNDlfNlR2YjFMR1pQUnNwUlJYTGVtNVQ1QTdNMmdSWmN3UjZqLV9wdU1GVFl2Q0hiZw?oc=5",
+      "one_liner": "머스크가 데이터센터 부채 위기를 경고했고, 연준의 매파적 금리 인상 충격으로 미 4대 지수가 급락했다는 보도가 이어졌다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [
+        "fed_upper",
+        "fomc_hike"
+      ],
+      "category": "central_bank",
+      "original_title": "머스크 \"데이터센터 부채 위기 이미 왔다\"…AI 생태계 위축 경고 - 한국경제"
+    },
+    {
+      "title": "비트코인, 달러 강세·연준 금리 인상 부담에 4만6천 달러 아래로 (원문: Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto)",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+      "one_liner": "달러가 저항선에 다가서고 연준 금리 인상이 짓누르며 비트코인이 금요일 4만6천 달러 아래로 더 밀렸다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "fomc_hike",
+        "dxy"
+      ],
+      "category": "central_bank",
+      "original_title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto"
+    },
+    {
+      "title": "유가 하락·기술주 반등에 비트코인 4만5천 달러 회복 노려 (원문: Bitcoin eyes $45K as oil tumbles, tech stocks rebound)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "유가가 8월 초 이후 최저로 떨어지고 미 증시가 장 초반 손실을 만회하자 비트코인도 따라 반등했다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "data",
+      "original_title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound"
+    },
+    {
+      "title": "미 중부사령부 \"해군 봉쇄로 이란 석유 수익 350억 달러 차단\"",
+      "source": "VOA 한국어 홈페이지",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFZWNIdlFMR0F0bFQ5aG1DejFwbEZPb2NkRUFuUzhzX0NacFVDd05YMGVjRmRaOTdieGpwUUpENW1sb0Zac3VORGJUT1pKSm94RWxwRW4xVTk4R2_SAV5BVV95cUxQU2ZCcUtSRU5fQU5DQ0YySnBTZEF1eDhnWHRLX2U5aFJDSGtpU2VkaUFUQV80Y2RSTW14c19ZQzRvQ0JOdWRiMEFaX1pwcWhRRE0tWEpYOXNianFyMElB?oc=5",
+      "one_liner": "미군 중부사령부가 해군 봉쇄로 이란의 석유 수익 350억 달러를 막았다고 밝혔고, 이란은 연료 부족에 12일 임시 공휴일을 지정했다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "미군 중부사령부 “미 해군 봉쇄로 이란 석유 수익 350억 달러 차단” - VOA 한국어 홈페이지"
+    },
+    {
+      "title": "美 하원, 이란전 종식 결의안 가결…트럼프 전쟁 수행에 첫 제동",
+      "source": "국민일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qaWEzNVpOd0Zha0EtUXAxZm5iRG5nQUFBcGtZekF5a1I2WFVxdVBRNm5nenZ4UnVqb3NGRTM3Qk9ycEJtZWFidHoxRGhJbW1CdklnaFpnZUw?oc=5",
+      "one_liner": "미국 하원이 이란전 종식 결의안을 가결해 트럼프 대통령의 전쟁 수행에 처음 제동을 걸었다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "policy",
+      "original_title": "美하원, 이란전 종식 결의안 가결⋯트럼프 전쟁 수행에 첫 제동 - 국민일보"
+    },
+    {
+      "title": "골드만삭스, NEOS 인수 뒤 비트코인 인컴 ETF 신청 철회 (원문: Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "골드만삭스가 NEOS 인수를 마친 지 8일 만에 비트코인 인컴 ETF 신청을 철회했다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook"
+    },
+    {
+      "title": "401(k) 코인 문 열렸는데…비트코인 63% 추락",
+      "source": "코인리더스",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41VTd5eHhYbWhHMnlFVGcyY0tFbWhWbzFhdm13VW51RVlocmxWWDJtWi1xLUY3RVJZVUtPMGJqZjNpcm0wYW9RVnBB?oc=5",
+      "one_liner": "401(k)에 코인 편입 길이 열렸지만 비트코인은 63% 추락한 상태라는 보도.",
+      "why_it_matters": "",
+      "confidence": 0.55,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "401(k) 코인 문 열렸는데…비트코인 63% 추락 - 코인리더스"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
