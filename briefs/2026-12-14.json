@@ -1,0 +1,107 @@
+{
+  "schema": 2,
+  "date": "2026-12-14",
+  "slot": "am",
+  "generated_at": "2026-12-14T03:33:48.917090+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [
+    "이번 주 오라클 등 AI 기업 실적 발표"
+  ],
+  "items": [
+    {
+      "title": "이더리움 스테이킹 대기 25일, 진입에서 이탈로 뒤집혀 (원문: Ethereum's 25-day staking wait has flipped from getting in to getting out)",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+      "one_liner": "약 150만 ETH가 스테이킹 이탈을 기다리며 10월의 진입 대기열과 반대 흐름이 됐다.",
+      "why_it_matters": "",
+      "confidence": 0.85,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Ethereum's 25-day staking wait has flipped from getting in to getting out"
+    },
+    {
+      "title": "5천선 턱걸이 코스피…이번 주 AI 실적 등 주목",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTbUc2WTVrU3ZwTlVhRVlCd1VmYlFUZVRTWWM1aEtaNFF1RDdXbXF3TTBpMXkxWjNrY1M1dVUwVlBCOGlFU05EUEF3czktSVU4Nk5Qb29jUEpsaWpqUlE?oc=5",
+      "one_liner": "코스피가 5천선에 걸친 가운데 외국인이 5.7조 원을 팔고 개인이 2조 원을 사들였으며, 이번 주 오라클 실적 등이 변수로 꼽힌다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "kospi"
+      ],
+      "category": "data",
+      "original_title": "5천선 턱걸이 코스피...이번 주 AI 실적 등 주목 - YTN"
+    },
+    {
+      "title": "GameStop, 3분기 공시에서 3,858 BTC 전량 3억 2,870만 달러에 매각",
+      "source": "Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12UnpJWlpUVVA3TEU2blA3UzJRempmaTMxbjM5RmdJYTUtTlZOR0FPcTNFQnNJVVY0TjJOcnA3NEEzRUNzRjg4bmdEREtTdXBiTlQ1dWVQVjF0c21TZ3JYZTdMdmZIZmpLTGR4dTlOYm4?oc=5",
+      "one_liner": "게임스톱이 3분기 공시에서 보유 비트코인 3,858 BTC를 3억 2,870만 달러에 전량 매각했다고 밝혔다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "GameStop, 3분기 공시에서 3,858 BTC 전량 3억 2,870만 달러에 매각 - Cryptonews"
+    },
+    {
+      "title": "피델리티 비트코인 ETF에 한 주 6억 610만 달러 유입…미국 현물 ETF 전체 유입액 웃돌아",
+      "source": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KNE8xeTdRUDMwdXd3SDJXQUQybGNCZXlicXZJYlIzU3JPOVl1a1JoQjh1ZUFPUFNOZ205WG9CcWpmNDVuS2ZqNE5rbG1renJ5MjFLNTd2T2d1ck1sR0V1QkhrdnZBeFU?oc=5",
+      "one_liner": "피델리티 비트코인 ETF로 한 주간 6억 610만 달러가 들어와 미국 현물 ETF 전체 유입액을 웃돌았다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "피델리티 비트코인 ETF에 한 주 6억 610만 달러…미국 현물 ETF 전체 유입액 웃돌아 - 제민일보"
+    },
+    {
+      "title": "초기 투자자 아닌 최근 매수자가 비트코인 급락 주도",
+      "source": "경향게임스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5ZlJ6WEQ5RjQwU1hMQzFGWUo5OWlLWmdCODNTcE80VnVMR0x6c19tQkoyd1FzalZ3R0kyRmpfUDdIdWZfVHNIVEhxQ1d6TjI2eWJ2ZTlZWk51MEZXTXBrWThWd0NKY3B5cXFtbw?oc=5",
+      "one_liner": "비트코인 급락을 초기 투자자가 아닌 최근 매수자들이 주도했다는 분석이 나왔다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "초기 투자자 아닌 최근 매수자가 비트코인 급락 주도 - 경향게임스"
+    },
+    {
+      "title": "양자컴퓨팅 논쟁 속…희귀 비트코인 수집품, 3000만달러 이체와 연관",
+      "source": "CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR0pZS2NRa29VdVVOSVc0SDFkSFZBSGd6Y3RoSEs3T2o2TzN5SGF3U3NGWnZPSDlCX1FBeV92UFlrbWdVcDl5d2JodGpSb0tLcDNQcWRjU3Zncll6bmRWOWNVLWxqaElBNWVSVmxaaFhIcVhwOTlaQzdWRW9HN0l2RWdpdjd4UHB2Vjh1LW1ubTFrc0RKc0YwVGsyTmlEbG9NR1NweHRnMzRtWktxYlpFYTFyMzBJSkpScmFHUG9jclhIeGF5?oc=5",
+      "one_liner": "양자컴퓨팅 논쟁 속에 희귀 실물 비트코인 수집품과 연관된 주소에서 3000만 달러 규모 이체가 있었다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "양자컴퓨팅 논쟁 속…희귀 비트코인 수집품, 3000만달러 이체와 연관 - CoinDesk"
+    },
+    {
+      "title": "비트코인 대신 우선주 샀다…스트래티지, 평가손 37%",
+      "source": "코인리더스",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qS01BYVhybHZPSFBQTHl3ODBTU0tpeUxDU3lVYTlGWm84cXhOajl2ZmwyRGRmY3lDVWVEYUp4Y1VRam9DcjUtYjRB?oc=5",
+      "one_liner": "스트래티지가 비트코인 대신 우선주를 매입했으며 평가손이 37%로 전해졌다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 대신 우선주 샀다…스트래티지, 평가손 37% - 코인리더스"
+    },
+    {
+      "title": "후티 \"사우디 공습에 어린이 6명 등 최소 9명 사망\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KaXFzcDUxQWRyVTBDZHptdW16aTQtNDFRb3VRc182ekpIZElZSmNpWUJWa3ZMNTRhWi1qZkJDbGJLN1V2d2MyaEttSEhibVlZWU9YTUhHNVR0OU3SAWBBVV95cUxPRkdjNEozSE91Q0hZQThKUlZMTzV2cEtuQlVqWlBIVjllNjRBbnlSdWhVWVNwT0RBMDJhTXhYMVA4X0JtZnE1QW5JckZiV1czU21vclFCaXJUejRnZloyVDQ?oc=5",
+      "one_liner": "후티 반군이 사우디 공습으로 어린이 6명 등 최소 9명이 숨졌다고 주장했고, 후티는 예멘 아덴을 공격해 4명이 사망했다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "policy",
+      "original_title": "후티 \"사우디 공습에 어린이 6명 등 최소 9명 사망\" - 연합뉴스"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
