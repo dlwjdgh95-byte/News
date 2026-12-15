@@ -1,0 +1,100 @@
+{
+  "schema": 2,
+  "date": "2026-12-16",
+  "slot": "am",
+  "generated_at": "2026-12-16T00:09:03.777140+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [
+    "러시아·우크라, 성탄절 앞두고 개전 후 최대 포로 교환 - 연합뉴스",
+    "소수의견 금통위원 \"금리인상 방향성 유지…속도는 내수 상황 고려\" - 연합인포맥스"
+  ],
+  "items": [
+    {
+      "title": "호르무즈서 카타르 LNG선 피격…이란 \"유조선 2척 기뢰 접촉\" - 연합뉴스",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HcDJWcnJXRHdzdWhIRE5KUVA4NkRaTWdybG92RVpxbXlOVDVYYjNBVDM2YkpOLThGZS1uMmF2V3Y2Y2tGekN6dWI5STJrYWkzZkd5dzNqc3JYNHPSAWBBVV95cUxOS1U4Ym5jc1dzMUhpZkFfNmxkcHRoWHlzUTgzT0tacGx6TUZBR3ZsUXpzdkNDekQyYWtoLTl0T2ZrbjlZbDJKSVN5X2F0RXhXVTVNY2pRWTAwdl91dDMyMmg?oc=5",
+      "one_liner": "호르무즈서 카타르 LNG선 피격…이란 \"유조선 2척 기뢰 접촉\" - 연합뉴스",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "tags": [
+        "world"
+      ]
+    },
+    {
+      "title": "‘세계의 분열’ 고스란히 생중계…G20 정상들, 관세·우크라 전쟁 놓고 설전 - 한겨레",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54bHJqc00wYVd3azVIWlZtaV94ZFlJVktfY25oOGFUUkNjdXVLdVdlWHBhamtUbEdIczBzaC1oUXExYndrMG56ZjBxVUFQZ0tBUnNqc2ZGV1EtLTg3czAyeGVDNDNpLVAzOTBYbmhWdw?oc=5",
+      "one_liner": "‘세계의 분열’ 고스란히 생중계…G20 정상들, 관세·우크라 전쟁 놓고 설전 - 한겨레",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "core_yoy",
+        "kr_exports",
+        "usdkrw"
+      ],
+      "category": "policy",
+      "tags": [
+        "world"
+      ]
+    },
+    {
+      "title": "러시아·우크라, 성탄절 앞두고 개전 후 최대 포로 교환 - 연합뉴스",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GeDY0bkdhQUt4bXVwc1R1MDduZkc4bTd3WGJ6cWh3VzZ6Z0Fwd1F1WUlkN3A1OXdQTFJxM0RYZWYwWmEyWnQ5SVlzZWFwMWljUkhNOHJZeWtZVDTSAWBBVV95cUxPYzdfTEk2MmNEOHQwQUlmUzBWWmozWWQwVm1ZNnBhRDM4UzljbC11T1RQNmIxaFBaZFR3VFBJeExIOWhVUHR4ODhoMGwxWkxNRjR1bW9fS2tJMHJwVEdkeGc?oc=5",
+      "one_liner": "러시아·우크라, 성탄절 앞두고 개전 후 최대 포로 교환 - 연합뉴스",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "title": "젤렌스키, 성탄·새해 휴전 합의 확인…\"완전 휴전 기대\" - 연합뉴스TV",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52cWpORXdGeHJKWHJPVHNkUXF2OEF6RE5iMVBzZ3FoWmRQajdIX3NFNkZTbzBzc0xLQTNwWmV6c1pISnltcHJxX2Zxa25hODBHY2JGYVRXU1JjTWNNY3VCaUlTbU1YUEU?oc=5",
+      "one_liner": "젤렌스키, 성탄·새해 휴전 합의 확인…\"완전 휴전 기대\" - 연합뉴스TV",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "tags": [
+        "world"
+      ]
+    },
+    {
+      "title": "소수의견 금통위원 \"금리인상 방향성 유지…속도는 내수 상황 고려\" - 연합인포맥스",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkNHMzem9rbDllSHRwbkY5MVQxdF93ZGJjU2tKVFRUbmh6SEJOR2k2N0c5UjNHMVgxczBHRjFJQ1NmWWtMdDAtMkJEVDR6eWR4RmYwRWMzNGFmQ0FjR0pRaS1RRWtGcUtrMjFGOHR6Ql_SAXRBVV95cUxOZzNtdWNtWE15Q0JUQnRvblFQOGMzbmowMnRiNjBuZGNiVTk2b0VPcG84YTdJUWdKY1pBNWpFVlFNQWsycy1zR3pVRE52dlBieXVLLUhfdWpTZXVITUtfNmdqTHliRlVpM3hSV0Q5djZURUxPTg?oc=5",
+      "one_liner": "소수의견 금통위원 \"금리인상 방향성 유지…속도는 내수 상황 고려\" - 연합인포맥스",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "bok_rate",
+        "core_yoy",
+        "core_3m"
+      ],
+      "category": "central_bank",
+      "tags": [
+        "business"
+      ]
+    }
+  ],
+  "archived_count": 3,
+  "failed_sources": []
+}
