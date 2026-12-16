@@ -1,0 +1,111 @@
+{
+  "schema": 2,
+  "date": "2026-12-17",
+  "slot": "am",
+  "generated_at": "2026-12-17T03:33:50.053288+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [
+    "한-미 정상회담(12/19, 마이애미)",
+    "영국·일본 중앙은행 금리 결정(이번 주)"
+  ],
+  "items": [
+    {
+      "title": "비트코인 4만3천 달러 하회…ETF에서 7억8천만 달러 유출 (원문: Bitcoin sinks below $43K as investors pull $780M from ETFs)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "투자자들이 이번 주 영국·일본의 금리 인상 가능성과 미중 무역 갈등 재부각에 대비하며 비트코인 ETF에서 7억8천만 달러를 뺐다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "central_bank",
+      "original_title": "Bitcoin sinks below $43K as investors pull $780M from ETFs"
+    },
+    {
+      "title": "이란, \"곧 미 함정 선제 공격\" 위협…호르무즈 해협 긴장",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MQ1AzdE9BcGJnQ0RSTXFaUzM5ZFEza0pGX3FCMlFSQ0NweXBWX19mbG9lUzhjNEJYQzNsRVhVTUJKUDNOWHFqeWNIV0VHSWFyMTR5ei1nXzd5ZmxP?oc=5",
+      "one_liner": "이란이 해상 봉쇄를 뚫겠다며 미 함정 선제 공격을 위협했고, 트럼프 대통령은 이란이 핵 활동을 재개하면 타격하겠다고 밝혔다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "이란, 해상 봉쇄 뚫으려 \"곧 미 함정 선제 공격\" 위협... 호르무즈 해협 일촉즉발 - 뉴스핌"
+    },
+    {
+      "title": "코스피 29.65p(0.59%) 오른 5039.69 마감 (원문: [속보] 코스피 29.65p(0.59%) 오른 5039.69(마감))",
+      "source": "etoday",
+      "url": "https://www.etoday.co.kr/news/view/2661793",
+      "one_liner": "코스피가 29.65p(0.59%) 올라 5039.69로 장을 마쳤다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "kospi"
+      ],
+      "category": "data",
+      "original_title": "[속보] 코스피 29.65p(0.59%) 오른 5039.69(마감)"
+    },
+    {
+      "title": "3년 만에 처음으로 비트코인이 다른 코인보다 더 크게 하락 (원문: For the first time in three years, bitcoin is falling harder than other coins)",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+      "one_liner": "양자컴퓨팅 우려와 금리 상승이 주요 토큰 전반을 눌렀지만 하락폭은 비트코인이 가장 컸다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "For the first time in three years, bitcoin is falling harder than other coins"
+    },
+    {
+      "title": "비트코인 급락에 금 반사이익…씨티, 가상자산 헤지 효과엔 신중론",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJUmhsYUl2ZWJEMkU5SkJNZHRtM3RTQ2czcmxRTElmYXZaQURNSG16enBSbWM5TUhzZ1VxSzFrWk84WmkzQVNqd2M0TE1HUXdl?oc=5",
+      "one_liner": "비트코인 급락 속 금이 반사이익을 봤고, 씨티는 가상자산의 헤지 효과에 신중한 입장을 냈다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 급락에 금 반사이익…씨티, 가상자산 헤지 효과엔 신중론 - 블루밍비트"
+    },
+    {
+      "title": "이 대통령, 19일 마이애미서 트럼프와 정상회담…취임 후 네 번째",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMLWtpcUxUT2lhcFd1MnlyYUdTZ0JYUllVZmItOUhPZ0hha1pZRnAyS0xOc0thOXVMMWRVN3NXX0xxRXpabV9sMFdfdEZ4NkRkNzFaUzVYNnRDcWNqQmZjLUpMZ1B1WUU?oc=5",
+      "one_liner": "이재명 대통령이 19일 트럼프 대통령과 정상회담을 갖고 경제·안보 협력을 논의한다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "policy",
+      "original_title": "이 대통령, 19일 마이애미서 트럼프와 정상회담…취임 후 네번째 - 연합뉴스TV"
+    },
+    {
+      "title": "미중 정상, 반도체 협력 합의…트럼프 \"수출 확대 용의\"",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xMTlzR2VMcTREbk9ob1hpNjJIdFdnYkp0M1gzVFlqdkxTWHNtYTVROFBWNnhKM0lOd1M3NE0xbWkzZGNvMFNDTVEzZ2RmWUl4cHllQkh0clNGc2lWeVE?oc=5",
+      "one_liner": "미중 정상이 반도체 협력에 합의했고 트럼프 대통령은 수출 확대 용의를 밝혔으나 무역휴전 언급은 없었다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "data",
+      "original_title": "미중 정상, 반도체 협력 합의…트럼프 \"수출 확대 용의\"(종합) - 뉴스1"
+    },
+    {
+      "title": "신현송 한은 총재 \"지방 이전 시 대외신인도에 부정적\"",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PNFdWUVRDdUZMRUpDdEZUZEJxWEEzakFRMTZIRFF4Slh3NDV5eXdWcE1hU2ctZ3ItRVZ1dzFJc3NqcW9Vc3JMakhHdmJtcW93T1JGc0xjV1dKUDl6UU9xZ3ozc01rcDFFek9UUjhiR3JPTk1LWnfSAWZBVV95cUxNaDdfRDZsdEdvWE93VHk4d1d5OVlpUWNrdUtNNzdYQ002VVg5VkxZTzMtc3dhcmtNRExTanFhUVZoSE9qRE5EODh4S2hNR1ZXNXg5OEYtMVI2d3pXTUs2SGV6NnZ2Qnc?oc=5",
+      "one_liner": "한은 총재가 한은은 행정기관이 아니라며 지방 이전 시 대외신인도에 부정적이라고 밝혔다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "central_bank",
+      "original_title": "신현송 “한은은 행정기관 아니다” 지방이전설에 반기 - 동아일보"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
