@@ -1,0 +1,110 @@
+{
+  "schema": 2,
+  "date": "2026-12-18",
+  "slot": "am",
+  "generated_at": "2026-12-18T03:33:41.688599+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [],
+  "items": [
+    {
+      "title": "이란 혁명수비대 \"호르무즈서 유조선 폭발…'지능형 감시' 새 단계\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YSHBvWTVCRmprb2lIWnVhdUZPMTVWZGppM01Lc0xZU1k5TkpkZTNkc1ZxN2pudktvMW5EeDRmbG5iYzcxSnlfNmF5MWVMVGlJX3otb2NudFhFTUHSAWBBVV95cUxPMGFUWExvLWlQbmMzeDg5amdUWUh3VUx1dVdEZG9GV0V2SUtmakJ2dnNnRHhwbi1UMTFUU1pYd3JPN3hEVlZoT0tpSHdVLWFXakxpblBROUlXTEh2MDRERTc?oc=5",
+      "one_liner": "이란 혁명수비대가 호르무즈 해협에서 유조선 폭발을 밝히며 '지능형 감시' 새 단계를 언급했고, 트럼프는 이란 핵 활동 재개 시 타격을 경고했다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "이란 혁수대 \"호르무즈서 유조선 폭발…'지능형 감시' 새 단계\" - 연합뉴스"
+    },
+    {
+      "title": "ECB 금리 인상에도 비트코인 4만5천 달러 위 유지, 기술주 랠리 (원문: Bitcoin holds above $45K as tech stocks rally, ECB raises rates)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "유럽중앙은행이 금리를 올렸지만 비트코인은 목요일 5% 가까이 올랐고, ETF에서는 10억 달러 넘게 빠져나갔다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "dxy"
+      ],
+      "category": "central_bank",
+      "original_title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates"
+    },
+    {
+      "title": "달러, 8주 연속 주간 상승 앞둬…닷컴 위험 경고도 (원문: Dollar Eyes 8th Weekly Gain as Analysts Warn of Dot-Com Risks)",
+      "source": "menafn",
+      "url": "https://menafn.com/1112131433/Dollar-Eyes-8th-Weekly-Gain-as-Analysts-Warn-of-Dot-Com-Risks",
+      "one_liner": "끈질긴 인플레이션과 수요에 힘입어 미국 달러가 8주 연속 주간 상승에 다가섰다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [
+        "dxy"
+      ],
+      "category": "data",
+      "original_title": "Dollar Eyes 8th Weekly Gain as Analysts Warn of Dot-Com Risks"
+    },
+    {
+      "title": "[시황] 비트코인 4만6000달러 상회…김치프리미엄 0.73%",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5US2lyX1NLRG5nZDFCVTlMbWlCYXRmUlZLd0xwRzlmS2lYNkZBOEtzd3F0d2R0NkVRX2dWa0FmbEtwRG1uNHRMOWlnT0dpdzdS?oc=5",
+      "one_liner": "비트코인이 4만6000달러를 넘어섰고 김치프리미엄은 0.73%다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "[시황] 비트코인 4만6000달러 상회…김치프리미엄 0.73% - 블루밍비트"
+    },
+    {
+      "title": "이더리움 재단, 비트코인 암호에 '훨씬 더 치명적인 공격' 발견 (원문: Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography)",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "one_liner": "저스틴 드레이크가 바이낸스의 '벙커 모드' 전환을 언급하며 토네이도 캐시 사용자에게 며칠 안에 인출하라고 권했다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography"
+    },
+    {
+      "title": "비트코인 단기 보유자 투매, 2022년 중반 수준 도달",
+      "source": "CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUUZKUDZlb29HSHdnNzNOY0hkdUxURjNnYnZtOGxvZEE2R3ktd0VfXzc1NWtHclNHd1hGcnhCT2RhRVpnOE5mblNyU2VzRG14VDBIblgwbmhpTXB5enpfWk91OTFJWXh4aGVsb0hwZURRYTBRMUFMRUhCVWg2VWFRYVBiRk9HRkpBMEs1QVE5b0c3enNrQm00?oc=5",
+      "one_liner": "비트코인 단기 보유자의 투매가 2022년 중반 수준에 이르렀다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 단기 보유자 투매, 2022년 중반 수준 도달 - CoinMarketCap"
+    },
+    {
+      "title": "클린스파크, 비트코인 7442개 매각…텍사스 585MW 전력 확보 진전",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41S0pZZEpZby1HTlFVanltRGRZR0dfRmtVLS1Sa1hSSndoOGFFNy1TZXUzTjZmdFJMNFk0RENvYlFBYmF3bkVRVWZTOGp4TXdW?oc=5",
+      "one_liner": "채굴사 클린스파크가 비트코인 7442개를 팔았고 텍사스 585MW 전력 확보가 진전됐다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "클린스파크, 비트코인 7442개 매각…텍사스 585MW 전력 확보 진전 - 블루밍비트"
+    },
+    {
+      "title": "[미국 특징주] 비트코인 폭락에 올해 DJT 77%·ABTC 83% 하락",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qWlVYYUhCY0xDT1l4ZjlsY2lXRkJ5OFhMZm04R3JXeE5TODZqdXNTRmNUcDcweFh6cDJMMlk4VTZOQ2Rydm1xZGhkN2VlSEZYYmFzTzNVX0JnNkdl?oc=5",
+      "one_liner": "비트코인 폭락으로 올해 DJT가 77%, ABTC가 83% 내려 투자자 손실이 29억 달러에 이른다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "[미국 특징주] 비트코인 폭락에 올해 DJT 77%·ABTC 83%↓...투자자 29억달러 손실 - 뉴스핌"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
