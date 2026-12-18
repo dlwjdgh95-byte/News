@@ -1,0 +1,109 @@
+{
+  "schema": 2,
+  "date": "2026-12-19",
+  "slot": "am",
+  "generated_at": "2026-12-19T03:33:48.028284+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [],
+  "items": [
+    {
+      "title": "일본 금리 31년 만의 최고로 인상…비트코인 4만5천달러 회복 (원문: Bitcoin reclaims $45K as Japan raises interest rates to 31-year high)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "일본이 금리를 1995년 이후 최고 수준으로 올린 가운데 비트코인이 4만5천달러 위로 반등했다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [],
+      "category": "central_bank",
+      "original_title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high"
+    },
+    {
+      "title": "이란, 호르무즈 일대 선박 공격 확대",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JelpJOGhRT2xadUI4ekdLQ2FtZHJpV0pXOHBvNEFNQWlKSmpPU01jOXo5d3VORk5mel9RNDk4QXI0dEtSMm4zRkEtTndJUmNTNFNfVnR5bDU1QQ?oc=5",
+      "one_liner": "이란전 발발 후 호르무즈 일대 상선 피격이 최소 200건에 이르고, 이란은 미국과 진지한 협상이 없다고 밝혔다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "이란, 호르무즈 일대 무차별 선박 공격 확대…염소 운반 목선까지 표적 - 한국경제"
+    },
+    {
+      "title": "트럼프, 미-중 무역휴전 연장 시사",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ0FpM1Ftd3VGR0xSUVk3bnVQdHFPYkZVQU1Dck5jdG5sZHNhd1MwaG9tVW5CVHNMNWtYOG5jU0lCNi1vNE8zSGtQRjByeEdPaXJkd2wyQ0FvQkJya0ZRU2xmdFFBd29jekNLU3prRWdNTHZSOVc5QWZIcVlpQUJkYlF3?oc=5",
+      "one_liner": "트럼프가 '올바른 합의'가 있으면 미중 무역휴전을 연장할 수 있다고 시사했고, 정제용 원유 중국 수출 논의도 시작됐다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [
+        "wti",
+        "kr_exports"
+      ],
+      "category": "geopolitics",
+      "original_title": "트럼프, 미-중 무역휴전 연장 시사…“올바른 합의 있으면” - 한겨레"
+    },
+    {
+      "title": "비트코인 12월 20% 넘게 하락…반등 지지선 못 찾아",
+      "source": "블록미디어",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yVld3RzhGWHJJeEthaGRfalFBQ0pmUkl5NmFNVnF1NXFsUjZ0VV9qYmVqTWVvS3BraV91Nk95TW9mYXBUaW1BaU5yWEdSR0NxQ1JQX2k5ZFk?oc=5",
+      "one_liner": "비트코인이 12월 들어 20% 넘게 떨어지며 지지선을 찾지 못하고 있다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 12월 20% 넘게 하락⋯반등 지지선 못 찾아 - 블록미디어"
+    },
+    {
+      "title": "비트코인 30일 실현 순손실, 2011년 이후 최대",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xdG56bm8teVNuYVlKVzlsc3BSOVQ0S1pobGJwTDAwcnZNWTBsRUxIZGpaclBWWTZGZDA5RHp4Y0Z0UU9pU2I5dzRiaVVxZ2U3?oc=5",
+      "one_liner": "비트코인의 30일 실현 순손실이 급증해 2011년 이후 최대 규모를 기록했다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인, 30일 실현 순손실 급증…2011년 이후 최대 규모 - 블루밍비트"
+    },
+    {
+      "title": "비트코인 ETF IBIT 하락 베팅 사상 최고…JPMorgan",
+      "source": "CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWGxjOHZCQWhZV0ZUYWZuWXhqQ253c2dGV0x1Z0hXeHZrTHJqMnV0SW9UdlhoUUlKRlZxQXJWdGxrNGxHWjgzZjZmQ3piT1hPcXdxMzkwb0o4d3VoNzhJNTZQZ3JXUHJudmxzWklSX3VTZklseTRIY1Nkd0s0QWVyNG5iNmdtZzhQZVRJaDFubw?oc=5",
+      "one_liner": "JPMorgan에 따르면 비트코인 ETF IBIT에 대한 하락 베팅이 사상 최고치를 기록했다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 ETF IBIT에 대한 하락 베팅, 사상 최고치 기록…JPMorgan - CoinMarketCap"
+    },
+    {
+      "title": "시티, 스트래티지 목표가 하향",
+      "source": "마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82eXhMZXVhejB3TXhSSVV6NGtDM3hGOW9RY2ZPNVdLNzlMTXd2MFZDV19kZ2JPcXZFT2I2R25xVDVWRENzdkpxZFdxVm5fNk03Q2p2LUN6WkctajdxXy0wekR1RVJFeGhTQnEyWElyWXJFeEU?oc=5",
+      "one_liner": "시티가 비트코인 보안 우려와 기관 자금 유입 둔화를 이유로 스트래티지 목표가를 낮췄다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "스트래티지, 비트코인 보안 우려·기관 자금 유입 둔화…목표가 '하향'-시티 - 마켓인"
+    },
+    {
+      "title": "공공부문 부채 2000조 육박…GDP 대비 70% 넘어",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UQllrcGtZRGRWR1E5YWZpMVBHQS1VMG04aW81WFVtY2hZN2JFdjVVeUF1SEZCSGdTc2p2VXNIQzhjbFNDbEZveTZuMEZ6dnR2QjRiNGFQTnVOQQ?oc=5",
+      "one_liner": "작년 공공부문 부채가 2000조 원에 육박해 GDP 대비 70%를 넘었고, 정부부채는 1,427조 원으로 GDP 대비 53.3% 역대 최대다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "policy",
+      "original_title": "공공부문 부채 2000조 육박…작년 부채 GDP 대비 70% 넘어 - 한국경제"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
