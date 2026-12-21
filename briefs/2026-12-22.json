@@ -1,0 +1,105 @@
+{
+  "schema": 2,
+  "date": "2026-12-22",
+  "slot": "am",
+  "generated_at": "2026-12-22T03:33:50.604808+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [
+    "모닝 브리프: 미 상원 반도체 수출통제 통과, 중국 적극적 재정정책 예고, 호주 '완만한 경기침체' (원문: Morning Brief: Chip Export Controls Pass US Senate; China Plans More Proactive Fiscal Policy; Australia Is Already in a ‘Mild Recession’)"
+  ],
+  "items": [
+    {
+      "title": "미 국채가 하락…증시 산타 랠리 기대감에 10년물 5%대 재진입",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03Rk5vM040M0x4ZDQ4emhsczdVNVhjUl94a2hBdWttSnFOUnRjblhUb2swa19jakRIdEJhQ2xUWi1qS3QxMnVWN3NJSWczamJ5N1RwMV9qVVB5akZidEpXWjRqaW9iZlJPX1FwZ2lpOHc?oc=5",
+      "one_liner": "미 국채 가격이 내리며 10년물 금리가 5%대에 다시 올라섰다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "ust10y"
+      ],
+      "category": "data",
+      "original_title": "미 국채가 하락…증시 산타 랠리 기대감에 10년물 5%대 재진입 - 연합인포맥스"
+    },
+    {
+      "title": "이란이 미 해상봉쇄 돌파를 공언하자 비트코인 4만5천 달러 근처로 하락 (원문: Bitcoin falls toward $45K as Iran vows to break US naval blockade)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "이란 긴장으로 유가가 오르는 가운데 비트코인이 4만5천 달러 쪽으로 떨어졌다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "central_bank",
+      "original_title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade"
+    },
+    {
+      "title": "호르무즈해협 선박 공격 급증에 인도까지 가서 환적",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42VUIyeE0xcTFRZ3JXdTRRLVVwV3Zvd1k0c2ozNzRKa2ZiTHdfclplay1naU1RMEdHUm52YXZQLW40dXh3azZXTU54OGpwcEpDZjFUODBkRUttdEnSAWBBVV95cUxPMUZwNDl1S0JUdzhnRXhJRzYtdjBNWkhZVWN1UVpraGFNN2FiVkpoN29ZQ2VZSkl1bkdiSWZYZzIxYlo4Rll5Q0V3akNvemxHWThjWVBOQVh4d3ZTbVFETkU?oc=5",
+      "one_liner": "호르무즈해협 선박 피격이 늘어 화물을 인도에서 옮겨 싣는 사례가 생겼다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "호르무즈해협 선박 공격 급증에 인도까지 가서 환적 - 연합뉴스"
+    },
+    {
+      "title": "천연가스 바닥난 이란, 22일 관공서·학교 전면 폐쇄",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR1hRWkdIR3NvYlFxeHJFT2dlNUVVWVNBRGxzVHR1cGx6QXNMS0w0WE9tbzF0a1h3N1Z1MUxZSnA5d3ZHYmF4OUY5ZkloOTJYbjNYdTNiaHBxX0t5NmY2NUk4ckFqMVhpNS1Mb1VxcXNJbkpQckRfbVZISC1TU21VVFUwam96OHNydGpFZWtSaTA2WWNjdEs3WW0xZEtkUdIBsgFBVV95cUxQWmFDQnpIRDJxZWJodjBpZ1ExMkJnMzNxQ2xTRlk2aEduQ20yYzV6OV9RdVVBNzNwYlZVdlM2S2tONTRNTkt1R2t3WmFBRVB2bW5SZmhzOHF0WW9ja1Mtc3BEVmtmTW1ZZTdaLUFxc2tzbEZkT2Nickp3MEUxQVJyZTlaQzVrWlpSNDlVa1MyaUlfMmJyUmhSRmhqMlBzdjM5WWZYaVlhdmtJX1J2Z0NuUTlB?oc=5",
+      "one_liner": "미 해상봉쇄 속 가스 부족으로 이란이 22일 관공서와 학교를 닫는다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "policy",
+      "original_title": "천연가스 바닥난 이란, 22일 관공서·학교 전면 폐쇄… 한겨울 에너지 위기에 민생 마비 - Chosunbiz"
+    },
+    {
+      "title": "톰 리 \"비트마인, ETH 공급량 5% 모아 매수 종료\" (원문: Tom Lee says Bitmine is done buying ether after amassing 5% of its supply)",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+      "one_liner": "비트마인의 76주 연속 이더 매수가 끝났다고 톰 리가 코인데스크에 확인했다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply"
+    },
+    {
+      "title": "비트코인, 4만5000달러 재차 반납…글래스노드 \"연말 반등세 취약\"",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lcFVVOUtxQzU0NmpDYkRQS1dnLWVfYjhEajAwVWlRZlMxZ2d5Q19YaU92dkVwZFZtWTVCSExsYWtCYURwck9VcHZlWTJFdnRO?oc=5",
+      "one_liner": "비트코인이 다시 4만5천 달러 아래로 내려갔고 글래스노드는 연말 반등이 약하다고 봤다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인, 4만5000달러 재차 반납…글래스노드 \"연말 반등세 취약\" - 블루밍비트"
+    },
+    {
+      "title": "모닝 브리프: 미 상원 반도체 수출통제 통과, 중국 적극적 재정정책 예고, 호주 '완만한 경기침체' (원문: Morning Brief: Chip Export Controls Pass US Senate; China Plans More Proactive Fiscal Policy; Australia Is Already in a ‘Mild Recession’)",
+      "source": "cbnc",
+      "url": "https://cbnc.com/morning-brief-chip-export-controls-pass-us-senate-china-plans-more-proactive-fiscal-policy-australia-is-already-in-a-mild-recession/",
+      "one_liner": "미 상원이 반도체 수출통제를 통과시켰고 중국은 더 적극적인 재정정책을 예고했다.",
+      "why_it_matters": "",
+      "confidence": 0.55,
+      "indicators": [],
+      "category": "policy",
+      "original_title": "Morning Brief: Chip Export Controls Pass US Senate; China Plans More Proactive Fiscal Policy; Australia Is Already in a ‘Mild Recession’"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
