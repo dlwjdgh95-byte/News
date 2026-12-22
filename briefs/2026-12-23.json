@@ -1,0 +1,112 @@
+{
+  "schema": 2,
+  "date": "2026-12-23",
+  "slot": "am",
+  "generated_at": "2026-12-23T03:34:23.374130+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [
+    "美 물가 지표 발표 예정(일자 기사 미기재)"
+  ],
+  "items": [
+    {
+      "title": "美 반도체 수출 통제 강화에 코스피·코스닥 2% 동반 하락 (원문: [속보]美 반도체 수출 통제 강화에 코스피·코스닥 2% 동반 하락)",
+      "source": "edaily",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=04398486645681144",
+      "one_liner": "미 의회의 대중국 최첨단 반도체 수출 통제 강화 법안 통과와 외국인 매도로 코스피가 2% 넘게 내려 5100선으로 밀렸다.",
+      "why_it_matters": "",
+      "confidence": 0.85,
+      "indicators": [
+        "kospi"
+      ],
+      "category": "data",
+      "original_title": "[속보]美 반도체 수출 통제 강화에 코스피·코스닥 2% 동반 하락"
+    },
+    {
+      "title": "中상무부, 美 반도체 수출통제법 통과에 \"반드시 반격할 것\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WUDg5UWFtUEstclJWMlJsRjNHb1FNNU9QY3Jab0FaY0FrUHVVUW92aTBvdGJSNWY2QnFDdmtPWkZPWTJfaWdDUGZUVko1N3lyTjZtYVFMREpWLWPSAWBBVV95cUxONkkwVVlTUkUyRXkzTjJ4cmVFRlljN1MzaS1weFJCZXp0NFZvVUFXalJrYnI4b05oczNRN3hiVzlfTVpHQ25IMXpFcW42ZXp2V0l1YUYwRjB5aUMwM0FuUXE?oc=5",
+      "one_liner": "중국 상무부가 미국의 반도체 수출통제법 통과에 반격하겠다고 밝혔고, 트럼프는 서명·거부권 사이에서 침묵하고 있다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "kospi"
+      ],
+      "category": "data",
+      "original_title": "中상무부, 美 반도체 수출통제법 통과에 \"반드시 반격할 것\" - 연합뉴스"
+    },
+    {
+      "title": "이란 혁명수비대 \"미국 해상봉쇄 곧 돌파\"…호르무즈 유조선 폭발에 유가 3%대 상승",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuRTFfc2pHT3NMMzR4Sk9ORVdiWUFnWUZJZUQzbXU4Wm1EVm0xYWh6eHhvRTdSUlZ5blZKclYyS2RoNFRabjQ3elU0aGxWNVRQdDRIOUM5bVh0cktVX0d5X29MeDlYTE0?oc=5",
+      "one_liner": "IRGC가 미국 해상봉쇄를 곧 돌파하겠다고 했고, 호르무즈 해협에서 유조선 4척이 폭발했다는 보도에 유가가 3%대 올랐다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "이란 혁명수비대 \"미국 해상봉쇄 곧 돌파…항모 배치는 낭비\" - 연합뉴스TV"
+    },
+    {
+      "title": "이란, 쿠웨이트 미군기지 공격…\"미 영공 침범에 대응\"",
+      "source": "강원도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvak1xM2swUlJianM5RW9CVnNNRlZLb1d2V3RRYWp4NjNOcVVISGlHaUg3aWlfZmJuVmJCdjZvVERqYjF2NEFrMXFwaVZiZk9xQUNxWmxVWjRzekZXME9ndjh1cEJxdHhs?oc=5",
+      "one_liner": "이란이 미국의 영공 침범에 대응해 쿠웨이트 미군 기지를 공격했다고 밝혔고 쿠웨이트 전역에 공습경보가 내려졌다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "geopolitics",
+      "original_title": "이란, 쿠웨이트 미군기지 공격…“미 영공 침범에 대응” - 강원도민일보"
+    },
+    {
+      "title": "반도체주 하락 속 비트코인 4만5천 달러 근처…투자자들 美 물가 지표 대기 (원문: Bitcoin holds near $45K as chip stocks fall, investors await US inflation data)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "반도체주 하락 속 비트코인이 반등에 실패했고 12월 ETF 순유출이 20억 달러에 근접했다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "data",
+      "original_title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data"
+    },
+    {
+      "title": "비트코인 4만6천 달러 밑돌아, 윈터뮤트 4만 달러 붕괴 경고",
+      "source": "Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV2lFUVFqTDdOSk1mMmRzbzJEd2lQZjI4NlJ6c0lUU29GZUhhWmcybTRIVDFkMmZlNDZ6YVpMeW05TU5vVzc0SGFQSmZyRkk5MkdRbWFDcG1VaDZWR2FSUm5KejZsSW5WSVhRbXZuVHJTclBqTWh1eEMySmdRaFIwdDZLUzJmcUM2bGZCVmtvYXVaRElSOUVpTDFpZ1dLQXQxamxyTW81ampLR2dMWlpnbDktMmR2TkpKZkdyUHMwQQ?oc=5",
+      "one_liner": "비트코인이 4만6천 달러 아래로 내려갔고 윈터뮤트가 4만 달러 붕괴 가능성을 경고했다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 4만6천 달러 밑돌아, 윈터뮤트 4만 달러 붕괴 경고 - Bitcoin News"
+    },
+    {
+      "title": "비트코인, 고점 대비 64% 하락…옵션 시장 하락 베팅 역대급",
+      "source": "블록미디어",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qWGMwVzR1d3MxYnlLTFk0aWNuZUVEcjBwR1QyREJqRTFhOFhVTDYwenlsTTZkTW84YTNXeVc5M3J1MnVwSnIzRzVhS0JadkdJNlJwSEx6OEU?oc=5",
+      "one_liner": "비트코인이 고점 대비 64% 하락한 가운데 옵션 시장의 하락 베팅이 역대 최대 수준이다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인, 고점 대비 64% 하락⋯옵션 시장 하락 베팅 역대급 - 블록미디어"
+    },
+    {
+      "title": "비트맥스, 비트코인 전량 USDT 전환 공시에 상한가",
+      "source": "위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lOVVxbGQ0UzRvR1llbnlfQjVldkp1RjZMeXFjVlZBMnU0LTdnWUFldDVUdGZ2Mm1zdFdEYWRoOE51Zi1rcm1SUU1sSUpYY1FROW5XVDdB?oc=5",
+      "one_liner": "비트맥스가 보유 비트코인 전량을 USDT로 전환한다고 공시해 상한가를 기록했지만 주가는 연초보다 81% 낮다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트맥스, 비트코인 전량 USDT 전환 공시에 상한가…그래도 연초보다 81% 낮다 - 위키트리"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
