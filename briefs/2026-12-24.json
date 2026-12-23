@@ -1,0 +1,116 @@
+{
+  "schema": 2,
+  "date": "2026-12-24",
+  "slot": "am",
+  "generated_at": "2026-12-24T03:34:09.124234+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [
+    "美 1월 FOMC — 시장 반영 금리 인상 확률 85%",
+    "美 GENIUS법 1월 시행"
+  ],
+  "items": [
+    {
+      "title": "미국 물가가 금리 인상 기대를 키우는 가운데 비트코인 4만7천 달러 부근 거래 (원문: Bitcoin trades near $47K as US inflation fuels rate hike expectations)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "시장은 1월 연준 금리 인상 확률을 85%로 반영했고, 미국 현물 비트코인 ETF에서는 자금이 순유출됐다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "fomc_hike",
+        "core_yoy"
+      ],
+      "category": "central_bank",
+      "original_title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations"
+    },
+    {
+      "title": "이란 혁명수비대 \"호르무즈서 유조선 4척 기뢰 충돌 폭발\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PcTRkUnhJbjhGNVUxSkJDTS1idGNjemQ4RHdleXRZNnhrOXJqOW15MldzOVY5bW9ydjM4VXJsTGNIc1VjV0pxYmRfTGEyRHVhLUxGcFhzdGJybEXSAWBBVV95cUxPZjZGb01WajJmMldsWThfWE0wV0ZKdERKb3pmdnRBRXV1UzVIWFRHYXQwVUpvUnlkOEEtT1MwMjctTkVGRlpDRjlnYmlmaGoxMWpydWs1QlZIckEtaW85bFM?oc=5",
+      "one_liner": "이란 혁명수비대가 호르무즈 해협에서 유조선 4척이 기뢰와 충돌해 폭발했다고 밝혔고, 유가는 3%대 올랐다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "이란 혁명수비대 \"호르무즈서 유조선 4척 기뢰 충돌 폭발\" - 연합뉴스"
+    },
+    {
+      "title": "금·은 전망: 강달러와 연준 금리 인상 베팅에 귀금속 15개월 최저 부근 (원문: Gold, silver outlook: Precious metals hover near 15-month lows as strong dollar, Fed rate hike bets weigh)",
+      "source": "businesstoday",
+      "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-outlook-precious-metals-hover-near-15-month-lows-as-strong-dollar-fed-rate-hike-bets-weigh-575236-2026-12-23",
+      "one_liner": "국제 금 선물은 온스당 약 3,610달러, 은 선물은 약 41.38달러에서 거래됐다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "fomc_hike",
+        "gold",
+        "dxy"
+      ],
+      "category": "central_bank",
+      "original_title": "Gold, silver outlook: Precious metals hover near 15-month lows as strong dollar, Fed rate hike bets weigh"
+    },
+    {
+      "title": "트럼프 \"대중국 수출통제법, 대규모 무역전쟁 초래…반도체 시장도 폭락\"",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUFhb0ZPdF9FQVVaQzlKZHZPWWh3bjNKTjdpZ0tUSHRwY3BoczBMN3ZkS1VQYnZvSldHdU9BckpYVjdnZTRORi0zb1hXR1NCT1V6U0hNakdDVGlSVDg3YVlxbVprY2lKOVByMGdLZlRra29UZDVVcmlzVUg2bnkwTmNR?oc=5",
+      "one_liner": "트럼프 대통령이 대중국 수출통제법이 대규모 무역전쟁을 부르고 반도체 시장도 폭락한다는 취지로 말했다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "policy",
+      "original_title": "트럼프 “대중국 수출통제법, 대규모 무역전쟁 초래…반도체 시장도 폭락” - 한겨레"
+    },
+    {
+      "title": "비트코인, 양자 보안 연구 소식에 8% 급등…반도체주는 나스닥 끌어내려 (원문: Bitcoin Jumps 8% on Quantum Security Research as Chip Stocks Drag NASDAQ Lower)",
+      "source": "analyticsinsight",
+      "url": "https://www.analyticsinsight.net/news/bitcoin-jumps-8-on-quantum-security-research-as-chip-stocks-drag-nasdaq-lower",
+      "one_liner": "앤트로픽의 양자 보안 연구 발표 뒤 비트코인이 8% 올랐고, 나스닥 반도체주는 수출 통제 우려 속에 내렸다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "data",
+      "original_title": "Bitcoin Jumps 8% on Quantum Security Research as Chip Stocks Drag NASDAQ Lower"
+    },
+    {
+      "title": "美 OCC, GENIUS법 시행 앞두고 스테이블코인 규정 완화 검토 (원문: OCC weighs easing stablecoin rules ahead of GENIUS Act rollout)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "미 통화감독청(OCC)이 1월 GENIUS법 시행을 앞두고 스테이블코인 발행사의 재무 안전판 요건을 재검토하고 있다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "policy",
+      "original_title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout"
+    },
+    {
+      "title": "비트코인, 사상 첫 2년 연속 하락 눈앞…2027년 '4년 주기설' 시험대",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tVzQ2S0tNZGVwOVN4ekZkclJIVmxOa0RxdHkxQzRrVVdqeHhyTlhkQm1JRzhINHE2WTF1MlNlZldqZU9sZ2I3cWQ3V2lGcVZL?oc=5",
+      "one_liner": "비트코인이 사상 처음으로 2년 연속 하락 마감을 앞두고 있다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인, 사상 첫 2년 연속 하락 눈앞…2027년 '4년 주기설' 시험대 - 블루밍비트"
+    },
+    {
+      "title": "중국, 비트코인 채굴 금지 하드웨어까지 확대",
+      "source": "BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QY3k1dlNDNHBSSGFQWTBjM1hKXzN2b0FvUzVjN1UwQlpaR0ZKLU1VUzlheXk2TmJPOWstVEY1VTlLdHYxN19jcFU3cTVrRExLcldtRFg5V2N5WW1faUFnV0RxR2VRNzVCZG9fZA?oc=5",
+      "one_liner": "중국이 비트코인 채굴 금지 범위를 하드웨어까지 넓혔다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "중국, 비트코인 채굴 금지 하드웨어까지 확대 - BeInCrypto"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
