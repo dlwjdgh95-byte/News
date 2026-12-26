@@ -1,0 +1,112 @@
+{
+  "schema": 2,
+  "date": "2026-12-27",
+  "slot": "am",
+  "generated_at": "2026-12-27T03:33:30.371693+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [],
+  "items": [
+    {
+      "title": "이란군 \"호르무즈 해협 인근서 유조선 4척 기뢰 충돌·화재\" 주장",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBveFFkSzQyTXUxUjFUYTNYZTR0X2IycGVObTExQVZldk9iYUlOUTNON2pxWDJiUWk5MXZwRng3anBYZUVKY1V1d3lhbmhLWTVjSXZuZVBVdkZqU3A2X0l6YkI0Q2d6TVpZbU11bDB0ZFlEb2PSAWZBVV95cUxQSlFLNThYQXhxZUNDUTAwME52TlczZ0ZuYUt0T2VjZHBYeWE5cmxBd19zR3VnaWNYUDVOODZhNjhtSFZaY3Z0SVltbDNFMW9wQVItTXBoWTZXdnAzRUU4dmltQUZvMWc?oc=5",
+      "one_liner": "이란군이 호르무즈 해협 인근에서 유조선 4척이 기뢰와 충돌해 불이 났다고 주장했고, 외신은 진위에 물음표를 달았다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "이란군 “호르무즈 해협서 유조선 4척 기뢰 충돌…화재 발생” - 동아일보",
+      "flags": [
+        "unverified-claim"
+      ]
+    },
+    {
+      "title": "이 대통령, 한은 이전 반발에 \"비난하고 반발해도 해야 할 일 꼭 해내야\"",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5",
+      "one_liner": "이 대통령이 한국은행 이전 반발에 대해 해야 할 일은 해내야 한다고 말했고, 국민의힘에는 춘천은 되고 세종은 왜 안 되느냐며 납득하면 재검토하겠다고 했다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [],
+      "category": "central_bank",
+      "original_title": "이 대통령, 한은 이전 반발 속 “비난하고 반발해도 해야 할 일 꼭 해내야” - 한겨레"
+    },
+    {
+      "title": "비트코인, 26일 4만 8,970달러로 후퇴…실현가격 4만 9,490달러 하회",
+      "source": "위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WX3JLbGF1QlVGTGhGTDhmdXFZOXYzdmdLMnlFcnhwTVNDM001M2c1UnNWV2NCcXBULV8zbVVDM1k3UDBvV21lbnFGbV9KbkFwdWtESTZ3?oc=5",
+      "one_liner": "비트코인이 26일 4만 8,970달러로 내려 실현가격 4만 9,490달러를 밑돌았다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인, 26일 4만 8,970달러로 후퇴…실현가격 4만 9,490달러 아래로 밀렸다 - 위키트리"
+    },
+    {
+      "title": "비트코인 ETF, 첫 연간 자금 유출 눈앞…74.5억 달러",
+      "source": "Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRlMzYmdfWHVaZUlnc1N3YjlKNXIzN0lmU0tXTWNvSjM2MkpZS2tObGZHek9fTGsxd09rUWk0NUdFeTZneXNyQXhNVjlqQUpFUVpUYzB3X3ljT1p5bU9mVjdJX005cHhGMHhQZkt6Ym9wMDJ5a28wQXo3bERLNUhtMVAzOGU0d3VveXc?oc=5",
+      "one_liner": "비트코인 ETF가 74억 5천만 달러 규모로 첫 연간 순유출을 앞두고 있다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 ETF, 첫 연간 자금 유출 눈앞: $7.45B - Cryptonews"
+    },
+    {
+      "title": "비트코인 ETF, 크리스마스 이브에 2억 8,170만 달러 유입…12월 순유출은 17억 달러 근접",
+      "source": "FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdGVxWU8yUm00TDdLLXBTclFPalR2RHIzbGZCUVY1b3FPb21aMXhWeldpSDdBZV9EeF9JLW0xSHd5MjlXdkF0MWNkQnNiVWo5VnkxMHVoa0xkdVlVMGVPcGczM3liNFItUDNlSHd3Nk1GdFU0MDV1VlpfbVhGN0FJa0llamdMTUNh?oc=5",
+      "one_liner": "비트코인 ETF에 크리스마스 이브 하루 2억 8,170만 달러가 들어왔지만 12월 전체로는 순유출이 17억 달러에 가깝다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 ETF 크리스마스 이브에 2.817억 달러 유입, 12월 순유출 17억 달러 근접 - FinanceFeeds"
+    },
+    {
+      "title": "비트코인 5,105개를 이더리움 16만 4,145개로 바꾼 고래…74%는 스테이킹",
+      "source": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mMlFaaExwdnhvSjRHc29ESU9CclZWc29EU0NxSXF5eHhXVWlQbGVGTEtYNHZlbVBveXhEa3lra200eFpGRGU2RzdjcU80YmJzRXZYcjFLTWpobmhtd3JHa1JPNlFWVEE?oc=5",
+      "one_liner": "한 고래가 비트코인 5,105개를 이더리움 16만 4,145개로 바꾸고 그중 74%를 스테이킹했다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인(BTC) 5,105개→이더리움(ETH) 16만4,145개 바꾼 고래…74%는 스테이킹 - 제민일보"
+    },
+    {
+      "title": "쿠웨이트 \"이라크 무장단체가 드론 공격\"…재발 방지 촉구",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14dWhGcGNoakxLaVozdlVjQmFJQkphVHlaeGE3VEItdjFCb1hfbWNYRS1pZ0VraXZDQThEZS1tSk4yb2IzOEJESC1rMWpVbUpWN3VIMjlzSGp6NGxkRmJEdTVQak1mdFE?oc=5",
+      "one_liner": "쿠웨이트가 이라크 무장단체의 드론 공격을 받았다고 밝히고 재발 방지를 촉구했다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "쿠웨이트 \"이라크 무장단체가 드론 공격\"…재발방지 촉구 - 연합뉴스TV"
+    },
+    {
+      "title": "미국 암호화폐 규제 결산: 2026년 진전과 2027년 쟁점 (원문: US crypto regulation: The year in review and what’s at stake in 2027)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "미 규제당국이 2026년 스테이블코인·수탁·거래 규칙을 진전시켰고, 의회 권력 이동이 2027년의 변수로 꼽혔다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "policy",
+      "original_title": "US crypto regulation: The year in review and what’s at stake in 2027"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
