@@ -1,0 +1,105 @@
+{
+  "schema": 2,
+  "date": "2026-12-28",
+  "slot": "am",
+  "generated_at": "2026-12-28T03:33:39.263178+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [],
+  "items": [
+    {
+      "title": "현물 비트코인 ETF, 첫 연간 순유출 눈앞…올해 74억 5,000만 달러 유출",
+      "source": "위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXgtRjNzZ0lXS2hDRVlCSFhnVVdCaV95QThpRmx5S2I2aGlfT2JTRWlwdHJtM2ZwZGZmNmV4c3dGSE1MRi1WOGVsTFR0SW8wMXVUcmNR?oc=5",
+      "one_liner": "현물 비트코인 ETF에서 올해 74억 5,000만 달러가 빠져나가 첫 연간 순유출을 앞두고 있다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "현물 비트코인 ETF, 첫 연간 순유출 눈앞…올해 74억 5,000만 달러 빠졌다 - 위키트리"
+    },
+    {
+      "title": "비트코인·이더리움 ETF, 크리스마스 주간 순유입 전환",
+      "source": "코인리더스",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XRzBVUlJhb3ZheDNWUzZuZGRTYXhURGdjdml5VGl4V0cxdHZQZklVeEI0OTZIQTBEbHczX2tfdjdhUnhJVHY5Rjh3?oc=5",
+      "one_liner": "비트코인·이더리움 ETF가 크리스마스 주간에 순유입으로 돌아섰으나, 기사는 '함정이 있다'고 짚었다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인·이더리움 ETF, 크리스마스 주간 순유입 전환…하지만 함정이 있다 - 코인리더스"
+    },
+    {
+      "title": "비트코인 약세장 425일로 역대 최장…종전 406일 기록 넘어",
+      "source": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93NFFXVTQ2NlJCTGZfcGZvMTlIamcwMlhleFBBTlR1YTRHdHF4cHBMZ1ZCUmx0bG9PVmphUGZ5THVvTE96eU9Qc1dSNktoYmZ1UmlmYlYtY2QteG1ycHZaeGRBMGRfUGs?oc=5",
+      "one_liner": "비트코인 약세장이 425일째 이어져 2013~2015년의 406일을 넘어 역대 최장을 기록했다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인(BTC), 약세장 425일로 역대 최장…2013년~2015년의 406일 기록 넘어 - 제민일보"
+    },
+    {
+      "title": "스트래티지, 비트코인 평가손실 217억 9,000만 달러 추산",
+      "source": "토큰포스트",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MLXB1bFNIbmFlZUNqZEpReTBLSHdLY2ZYcDFhRDFlMXZQbXZoZzZfQkdLcWJQcUdSWkNRZWpqVHdWY05DVzFfal8zS2IwVndYaTRiRHhiam84RzNNT2dSNtIBZkFVX3lxTE12UDUtdS1aRFRSZFZiNVpiTXk3QWFCUGt4dk9SU2d5d29LVUlGa0dtTU1OY3NEa3QyXzFGX2hkRnJXUThWdTFCRHdPMDFVd3lEaEdFRHM3TkdBQ1BGbzdrRFdsVFRZUQ?oc=5",
+      "one_liner": "스트래티지의 비트코인 평가손실이 217억 9,000만 달러로 추산됐다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "스트래티지, 비트코인 평가손실 217억9000만달러 추산 - 토큰포스트"
+    },
+    {
+      "title": "비트코인 채굴 산업, 해시레이트 급감에 대규모 매도까지",
+      "source": "코인리더스",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LUnZZbm5DeUR5WTJVMXRDWXZQd1pSTHpabC14LVlFZjd2RHJWWmVxMndtclZfSEJPakgwaHExNVF0dXBYVi1rUUtB?oc=5",
+      "one_liner": "비트코인 채굴 업계에서 해시레이트 급감과 대규모 매도가 함께 나타났다는 보도다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 채굴 산업의 혹독한 겨울…해시레이트 급감에 대규모 매도까지 - 코인리더스"
+    },
+    {
+      "title": "美 새 반도체 수출통제법 시행 땐 중국과 AI 격차 두 달 더 벌릴 수 있어",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcUJkMy1MdTM5TWZQSlU4VVB4YlBoNXk3WDVtQ0pDV1ZYdm9ZSW05NGQzSlBsSW1xT2IxN3FZTS13U2pmaWNRMWFUSE5IU2ZIbXBNWndDdUM3WmtscGNBTkxPcDFLR3dpalJya1NXMFBxTnVwWDZBZ2MtTDVCaHQxWmtNUQ?oc=5",
+      "one_liner": "미국의 새 반도체 수출통제법이 시행되면 중국과의 AI 격차를 두 달 더 벌릴 수 있다는 보도다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "kr_exports"
+      ],
+      "category": "data",
+      "original_title": "美, 새 반도체 수출 통제법 시행 땐 中과 AI격차 두 달 더 벌릴 수 있어 - 조선일보"
+    },
+    {
+      "title": "비트코인 선물시장, 순매수 전환에도 미결제약정은 감소",
+      "source": "경향게임스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3N0tvTWFFc3V2R3lJczJmd1hGWFhNLUFCSm9LSU5oN3Mxb2h5TWd1dGdORXAwU3JyXzlDOVhlUnFJX2xiSV9sM01RTHkzeHhZUUhaejdpT3RSbXRkVGZlT2NtYXAyQzFremZ0Tg?oc=5",
+      "one_liner": "비트코인 선물시장이 순매수로 돌아섰지만 미결제약정은 줄었다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 선물시장, 순매수 전환에도 미결제약정은 감소 - 경향게임스"
+    },
+    {
+      "title": "2026년 각국 정부의 비트코인 보유, 값비싼 대가를 치렀다 (원문: Bitcoin’s government adoption came with a hefty price tag in 2026)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "각국 정부의 비트코인 보유가 주류 편입의 상징에서 시장 불안의 원인으로 바뀌었다고 코인텔레그래프가 전했다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Bitcoin’s government adoption came with a hefty price tag in 2026"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
