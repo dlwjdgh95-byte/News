@@ -19,6 +19,7 @@ from typing import List, Optional
 from .model import Article
 
 _TAG_RE = re.compile(r"<[^>]+>")
+_ENTITY_RE = re.compile(r"&#?\w+;")  # 세미콜론까지 있는 것만 — `?a=1&copy=2` 같은 글자는 그대로 둔다
 _WS_RE = re.compile(r"\s+")
 _HANGUL_RE = re.compile(r"[가-힣]")
 
@@ -31,7 +32,7 @@ def strip_html(text: Optional[str]) -> str:
     """
     if not text:
         return ""
-    return _WS_RE.sub(" ", html.unescape(_TAG_RE.sub(" ", text))).strip()
+    return _WS_RE.sub(" ", _ENTITY_RE.sub(lambda m: html.unescape(m[0]), _TAG_RE.sub(" ", text))).strip()
 
 
 def detect_language(article: Article) -> str:

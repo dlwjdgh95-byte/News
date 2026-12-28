@@ -440,6 +440,7 @@ if __name__ == "__main__":
 def test_strip_html_decodes_every_entity():
     from news.normalize import strip_html
     assert strip_html('<p>AT&amp;T&nbsp;&#8216;실적&#8217;</p>\n<b>S&amp;P&hellip;</b>') == "AT&T ‘실적’ S&P…"
+    assert strip_html("x?a=1&copy=2&section=3") == "x?a=1&copy=2&section=3"
     assert strip_html(None) == ""
 
 
