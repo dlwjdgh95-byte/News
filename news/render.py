@@ -22,8 +22,6 @@ relevance의 필수 분류), IR 항목에는 ``indicators``·``category``가 붙
 
 from __future__ import annotations
 
-import html as _html
-import re
 from collections import Counter
 from datetime import datetime, timezone, timedelta
 from typing import List, Tuple
@@ -33,23 +31,6 @@ from .model import Article, SOURCE_A, SOURCE_B, SOURCE_C
 KST = timezone(timedelta(hours=9))
 
 _CIRCLED = ["①", "②", "③", "④", "⑤", "⑥", "⑦", "⑧", "⑨", "⑩"]
-
-
-def _esc(s: str) -> str:
-    """Escape text for Telegram HTML parse_mode."""
-    return _html.escape(str(s), quote=False)
-
-
-def _esc_attr(s: str) -> str:
-    return _html.escape(str(s), quote=True)
-
-
-def _html_to_md(s: str) -> str:
-    """Convert the HTML briefing to Markdown for the committed archive file."""
-    s = re.sub(r'<a href="([^"]*)">(.*?)</a>', r'[\2](\1)', s)
-    s = re.sub(r"</?b>", "**", s)
-    s = re.sub(r"</?i>", "_", s)
-    return _html.unescape(s)
 
 PUSH_CONFIDENCE_MIN = 0.45  # below this => archive only
 QUIET_LINE = "오늘은 지표와 관련된 필수 뉴스가 없습니다."
@@ -118,20 +99,15 @@ def _split_push_archive(arts: List[Article]) -> Tuple[List[Article], List[Articl
 
 
 def _fmt_article(a: Article, idx: int) -> str:
-    """One article as an HTML block: bold clickable title, then supporting lines
-    with light visual markers so the message scans well on mobile."""
-    title = _esc(a.title)
-    if a.url:
-        head = f'<b>{idx}. <a href="{_esc_attr(a.url)}">{title}</a></b>'
-    else:
-        head = f"<b>{idx}. {title}</b>"
+    """One article as a Markdown block: bold linked title, then supporting lines."""
+    head = f"**{idx}. [{a.title}]({a.url})**" if a.url else f"**{idx}. {a.title}**"
     lines = [head]
     if a.one_liner and a.one_liner != a.title:  # 휴리스틱은 제목=한줄요약 — 중복 생략
-        lines.append(_esc(a.one_liner))
+        lines.append(a.one_liner)
     if a.why_it_matters:
-        lines.append(f"💡 <i>{_esc(a.why_it_matters)}</i>")
+        lines.append(f"💡 _{a.why_it_matters}_")
     if a.implications:
-        lines.append(f"▸ 함의: {_esc(a.implications)}")
+        lines.append(f"▸ 함의: {a.implications}")
     if a.indicators:
         # 고정 형식 — 위키 수집기·다운스트림이 이 줄을 그대로 파싱할 수 있게 한다.
         lines.append(f"지표: {', '.join(a.indicators)}")
@@ -141,14 +117,14 @@ def _fmt_article(a: Article, idx: int) -> str:
         lines.append(f"분류: {a.rel_category}")
     meta = []
     if a.tags:
-        meta.append(" ".join("#" + _esc(t) for t in a.tags))
+        meta.append(" ".join(f"#{t}" for t in a.tags))
     if a.source_name:
-        meta.append(f"📰 {_esc(a.source_name)}")
+        meta.append(f"📰 {a.source_name}")
     if meta:
         lines.append("　" + " · ".join(meta))
     flags = [f for f in a.flags if f]
     if flags:
-        lines.append(f"⚠️ {_esc(', '.join(flags))}")
+        lines.append(f"⚠️ {', '.join(flags)}")
     if a.related:
         lines.append(f"↳ 관련 보도 {len(a.related)}건")
     return "\n".join(lines)
@@ -156,7 +132,7 @@ def _fmt_article(a: Article, idx: int) -> str:
 
 def _section(header: str, arts: List[Article], *, source_failed: bool = False,
              archived: int = 0) -> List[str]:
-    out = [f"<b>{header}</b>"]
+    out = [f"**{header}**"]
     if not arts:
         if source_failed:
             out.append("· 데이터 수집 실패")
@@ -174,7 +150,7 @@ def _section(header: str, arts: List[Article], *, source_failed: bool = False,
 
 
 def _bullets(items, cap: int) -> List[str]:
-    return [f"· {_esc(str(x).strip())}" for x in (items or []) if str(x).strip()][:cap]
+    return [f"· {str(x).strip()}" for x in (items or []) if str(x).strip()][:cap]
 
 
 def render_briefing(selected: List[Article], *, now: datetime | None = None,
@@ -183,11 +159,11 @@ def render_briefing(selected: List[Article], *, now: datetime | None = None,
                     top_insight: List[str] | None = None,
                     whats_changed: List[str] | None = None,
                     themes: List[str] | None = None,
-                    quiet: bool = False) -> Tuple[str, str, dict]:
-    """Return (telegram_text, markdown_archive, stats).
+                    quiet: bool = False) -> Tuple[str, dict]:
+    """Return (markdown, stats) for the committed briefs/ file.
 
-    telegram_text contains only push-worthy items; markdown_archive contains
-    everything (push + archived) for the committed briefs/ file. ``quiet=True``
+    Push-worthy items come first in their sections; the low-confidence remainder
+    follows under "## 아카이브". ``quiet=True``
     (관련 기사 0건인 날) adds QUIET_LINE under the date; the sections still
     render, each with "관련 기사 없음".
     """
@@ -205,74 +181,71 @@ def render_briefing(selected: List[Article], *, now: datetime | None = None,
 
     # --- Headline 3-line summary (from highest-confidence push items) ------
     head_pool = sorted(push_a + push_b + push_c, key=lambda x: x.confidence, reverse=True)[:3]
-    headlines = [f"{_CIRCLED[i]} {_esc(a.one_liner or a.title)}" for i, a in enumerate(head_pool)]
+    headlines = [f"{_CIRCLED[i]} {a.one_liner or a.title}" for i, a in enumerate(head_pool)]
 
-    tg: List[str] = ["📅 <b>오늘의 뉴스 브리핑</b>", _esc(date_str), ""]
+    lines: List[str] = ["📅 **오늘의 뉴스 브리핑**", date_str, ""]
     if quiet:
-        tg += [f"📭 {_esc(QUIET_LINE)}", ""]
+        lines += [f"📭 {QUIET_LINE}", ""]
 
     # --- Insight blocks (agent-generated) ---------------------------------
     insight_lines = _bullets(top_insight, 3)
     if insight_lines:
-        tg.append("🔭 <b>오늘의 관전 포인트</b>")
-        tg += insight_lines
-        tg.append("")
+        lines.append("🔭 **오늘의 관전 포인트**")
+        lines += insight_lines
+        lines.append("")
 
     changed_lines = _bullets(whats_changed, 4)
     if changed_lines:
-        tg.append("🔁 <b>어제 대비 달라진 점</b>")
-        tg += changed_lines
-        tg.append("")
+        lines.append("🔁 **어제 대비 달라진 점**")
+        lines += changed_lines
+        lines.append("")
 
     theme_lines = _bullets(themes, 3)
     if theme_lines:
-        tg.append("🧭 <b>오늘의 핵심 테마</b>")
-        tg += theme_lines
-        tg.append("")
+        lines.append("🧭 **오늘의 핵심 테마**")
+        lines += theme_lines
+        lines.append("")
 
-    tg.append("📌 <b>오늘의 헤드라인</b>")
-    tg += headlines if headlines else ["· 핵심 헤드라인 없음"]
-    tg.append("")
+    lines.append("📌 **오늘의 헤드라인**")
+    lines += headlines if headlines else ["· 핵심 헤드라인 없음"]
+    lines.append("")
 
-    tg += _section("💹 경제·시장", push_b, source_failed=SOURCE_B in failed_sources,
+    lines += _section("💹 경제·시장", push_b, source_failed=SOURCE_B in failed_sources,
                    archived=len(arch_b))
-    tg.append("")
-    tg.append(f"📊 <b>시장 분위기</b> · {_esc(market_mood(by_tag[SOURCE_B]))}")
+    lines.append("")
+    lines.append(f"📊 **시장 분위기** · {market_mood(by_tag[SOURCE_B])}")
     if SOURCE_B in failed_sources:
-        tg.append("· (경제 소스 일부 실패 — 대체 소스 사용)")
-    tg.append("")
+        lines.append("· (경제 소스 일부 실패 — 대체 소스 사용)")
+    lines.append("")
 
-    tg += _section("🌐 시사·국제", push_a, source_failed=SOURCE_A in failed_sources,
+    lines += _section("🌐 시사·국제", push_a, source_failed=SOURCE_A in failed_sources,
                    archived=len(arch_a))
-    tg.append("")
+    lines.append("")
 
-    tg += _section("🪙 크립토 (보조)", push_c, source_failed=SOURCE_C in failed_sources,
+    lines += _section("🪙 크립토 (보조)", push_c, source_failed=SOURCE_C in failed_sources,
                    archived=len(arch_c))
-    tg.append("")
+    lines.append("")
 
     # Events: prefer the lead agent's curated list; else derive deterministically.
     event_lines = [str(e).strip() for e in (events or []) if str(e).strip()]
     if not event_lines:
         event_lines = extract_events(selected)
-    tg.append("🗓 <b>오늘 주목할 이벤트</b>")
+    lines.append("🗓 **오늘 주목할 이벤트**")
     if event_lines:
-        tg += [f"· {_esc(e)}" for e in event_lines[:_MAX_EVENTS]]
+        lines += [f"· {e}" for e in event_lines[:_MAX_EVENTS]]
     else:
-        tg.append("· 예정된 주요 일정이 식별되지 않았습니다.")
+        lines.append("· 예정된 주요 일정이 식별되지 않았습니다.")
 
     if failed_sources:
-        tg.append("")
-        tg.append(f"ℹ️ 수집 실패 소스: {_esc(', '.join(failed_sources))}")
+        lines.append("")
+        lines.append(f"ℹ️ 수집 실패 소스: {', '.join(failed_sources)}")
 
-    telegram_text = "\n".join(tg).strip()
-
-    # --- Markdown archive (everything) — convert the HTML back to Markdown --
-    md = [f"# 뉴스 브리핑 — {date_str}", "", _html_to_md(telegram_text), ""]
+    md = [f"# 뉴스 브리핑 — {date_str}", "", "\n".join(lines).strip(), ""]
     archived = arch_a + arch_b + arch_c
     if archived:
         md.append("\n---\n## 아카이브 (낮은 신뢰도/약한 근거 — 미발송)\n")
         for i, a in enumerate(archived, 1):
-            md.append(_html_to_md(_fmt_article(a, i)))
+            md.append(_fmt_article(a, i))
             if a.evidence:
                 md.append(f"　• 근거: {a.evidence}")
             md.append("")
@@ -286,15 +259,14 @@ def render_briefing(selected: List[Article], *, now: datetime | None = None,
     }
     if quiet:
         stats["quiet"] = True
-    return telegram_text, markdown, stats
+    return markdown, stats
 
 
 # ---------------------------------------------------------------------------
 # Report-page IR
 # ---------------------------------------------------------------------------
-# The briefing used to end at Telegram. It now ends at a static report page in
-# the Miner repo, so alongside the Telegram text and the markdown archive we
-# emit a channel-neutral dict. Only push-worthy items go in: the page shows
+# The briefing ends at a static report page in the Miner repo, so alongside the
+# markdown archive we emit a channel-neutral dict. Only push-worthy items go in: the page shows
 # what the briefing would have pushed, and the low-confidence remainder stays
 # in the markdown archive where invest-wiki's collect_news.py already reads it.
 #

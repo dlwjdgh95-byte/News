@@ -11,9 +11,10 @@ It does NOT dedup or filter by topic — those are later, dedicated stages.
 
 from __future__ import annotations
 
+import html
 import re
 from datetime import timezone
-from typing import List
+from typing import List, Optional
 
 from .model import Article
 
@@ -22,13 +23,15 @@ _WS_RE = re.compile(r"\s+")
 _HANGUL_RE = re.compile(r"[가-힣]")
 
 
-def _clean(text: str) -> str:
+def strip_html(text: Optional[str]) -> str:
+    """Plain text from an RSS/API snippet: tags out, entities decoded, whitespace collapsed.
+
+    The collectors and this stage share it. Feed summaries hold only simple markup
+    (links, <b>, <p>), so a tag-stripping regex is enough.
+    """
     if not text:
         return ""
-    text = _TAG_RE.sub(" ", text)
-    text = (text.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
-                .replace("&quot;", '"').replace("&#39;", "'").replace("&nbsp;", " "))
-    return _WS_RE.sub(" ", text).strip()
+    return _WS_RE.sub(" ", html.unescape(_TAG_RE.sub(" ", text))).strip()
 
 
 def detect_language(article: Article) -> str:
@@ -41,9 +44,9 @@ def detect_language(article: Article) -> str:
 def normalize(articles: List[Article]) -> List[Article]:
     out: List[Article] = []
     for a in articles:
-        a.title = _clean(a.title)
-        a.summary = _clean(a.summary)
-        a.original_title = _clean(a.original_title) or a.title
+        a.title = strip_html(a.title)
+        a.summary = strip_html(a.summary)
+        a.original_title = strip_html(a.original_title) or a.title
         if not a.title or not a.url:
             continue
         a.language = detect_language(a)

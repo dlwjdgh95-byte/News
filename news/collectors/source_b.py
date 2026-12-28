@@ -18,12 +18,12 @@ Collectors only collect + map. No dedup / filter / translate / summarize here.
 
 from __future__ import annotations
 
-import re
 from datetime import datetime, timezone
 from typing import List, Optional
 
 from ..model import Article, SOURCE_B
 from .. import http, config, feeds, state
+from ..normalize import strip_html
 
 NEWSDATA_URL = "https://newsdata.io/api/1/news"
 
@@ -34,26 +34,12 @@ NEWSDATA_QUERY = "증시 OR 코스피 OR 환율 OR 주식 OR stock market OR eco
 # cached raw payload instead of re-spending NewsData credits.
 _CACHE_TTL_SECONDS = 24 * 3600
 
-_TAG_RE = re.compile(r"<[^>]+>")
-_WS_RE = re.compile(r"\s+")
-
 _VALID_SENTIMENTS = {"positive", "neutral", "negative"}
 
 
 # --------------------------------------------------------------------------
 # Helpers
 # --------------------------------------------------------------------------
-def _strip_html(text: str) -> str:
-    if not text:
-        return ""
-    text = _TAG_RE.sub(" ", text)
-    # Collapse a few common HTML entities + whitespace.
-    text = (text.replace("&amp;", "&").replace("&lt;", "<")
-                .replace("&gt;", ">").replace("&quot;", '"')
-                .replace("&#39;", "'").replace("&nbsp;", " "))
-    return _WS_RE.sub(" ", text).strip()
-
-
 def _parse_newsdata_date(raw: str) -> Optional[datetime]:
     """NewsData pubDate looks like '2026-06-24 06:30:00' (UTC). Be defensive."""
     if not raw:
@@ -109,7 +95,7 @@ def _newsdata_to_article(item: dict) -> Optional[Article]:
         url=url,
         source_name=source_name,
         source_tag=SOURCE_B,
-        summary=_strip_html(_safe_str(item.get("description"))),
+        summary=strip_html(_safe_str(item.get("description"))),
         published_at=_parse_newsdata_date(_safe_str(item.get("pubDate"))),
         category=_norm_category(item.get("category")),
         sentiment=_norm_sentiment(item.get("sentiment")),
@@ -208,7 +194,7 @@ def _collect_guardian() -> List[Article]:
             if not title or not url:
                 continue
             fields = item.get("fields") if isinstance(item.get("fields"), dict) else {}
-            summary = _strip_html(_safe_str(fields.get("trailText")))
+            summary = strip_html(_safe_str(fields.get("trailText")))
             published_at = None
             raw_date = _safe_str(item.get("webPublicationDate"))
             if raw_date:
@@ -250,7 +236,7 @@ def _collect_rss() -> List[Article]:
                 url=link,
                 source_name=(entry.source_name or source_label or "Google News").strip(),
                 source_tag=SOURCE_B,
-                summary=_strip_html(entry.summary or ""),
+                summary=strip_html(entry.summary or ""),
                 published_at=entry.published,
                 category="business",
                 sentiment=None,

@@ -12,42 +12,18 @@ happen here.
 
 from __future__ import annotations
 
-import re
 from datetime import datetime, timezone
-from typing import List, Optional
+from typing import List
 
 from ..model import Article, SOURCE_C
-from .. import http, config, feeds  # noqa: F401  (config kept for parity/future use)
+from .. import http, feeds
+from ..normalize import strip_html
 
 # Supplementary feeds are lower-trust than named primary outlets.
 _SUPPLEMENTARY_CONFIDENCE = 0.55
 
 # Cap the total items so a noisy supplementary source can't flood the pipeline.
 _MAX_ITEMS = 20
-
-_TAG_RE = re.compile(r"<[^>]+>")
-_WS_RE = re.compile(r"\s+")
-
-
-def strip_html(text: Optional[str]) -> str:
-    """Remove HTML tags + collapse whitespace from an RSS snippet.
-
-    Deliberately small and dependency-free: feed summaries contain only simple
-    markup (links, <b>, <p>), so a tag-stripping regex is sufficient here.
-    """
-    if not text:
-        return ""
-    cleaned = _TAG_RE.sub(" ", text)
-    # Unescape the handful of entities feeds actually emit.
-    cleaned = (
-        cleaned.replace("&amp;", "&")
-        .replace("&lt;", "<")
-        .replace("&gt;", ">")
-        .replace("&quot;", '"')
-        .replace("&#39;", "'")
-        .replace("&nbsp;", " ")
-    )
-    return _WS_RE.sub(" ", cleaned).strip()
 
 
 def _sort_key(article: Article) -> datetime:

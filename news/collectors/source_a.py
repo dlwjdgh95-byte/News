@@ -9,41 +9,17 @@ filtering, translation and summarization are downstream stages.
 
 from __future__ import annotations
 
-import re
-from typing import List, Optional
+from typing import List
 
 from ..model import Article, SOURCE_A
 from .. import http, config, feeds
+from ..normalize import strip_html
 
 # Confidence priors per the spec.
 _AGGREGATOR_CONFIDENCE = 0.6   # Google News RSS aggregates many outlets.
 _GUARDIAN_CONFIDENCE = 0.8     # Named, reputable outlet.
 
 _GUARDIAN_SEARCH_URL = "https://content.guardianapis.com/search"
-
-_TAG_RE = re.compile(r"<[^>]+>")
-_WS_RE = re.compile(r"\s+")
-
-
-def strip_html(text: Optional[str]) -> str:
-    """Remove HTML tags + collapse whitespace from an RSS/API snippet.
-
-    Deliberately small and dependency-free: feed summaries contain only simple
-    markup (links, <b>, <p>), so a tag-stripping regex is sufficient here.
-    """
-    if not text:
-        return ""
-    cleaned = _TAG_RE.sub(" ", text)
-    # Unescape the handful of entities feeds actually emit.
-    cleaned = (
-        cleaned.replace("&amp;", "&")
-        .replace("&lt;", "<")
-        .replace("&gt;", ">")
-        .replace("&quot;", '"')
-        .replace("&#39;", "'")
-        .replace("&nbsp;", " ")
-    )
-    return _WS_RE.sub(" ", cleaned).strip()
 
 
 def _category_for_feed(feed_name: str, url: str) -> str:

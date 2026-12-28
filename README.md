@@ -195,5 +195,6 @@ news/
 run.py            엔트리포인트
 .github/workflows/daily-briefing.yml   스케줄
 state/sent_log.json                    발송 이력
+state/last_run                         통합 루틴이 마지막으로 끝낸 슬롯
 briefs/{날짜}.md                        일일 아카이브
 ```

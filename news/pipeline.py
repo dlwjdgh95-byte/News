@@ -174,7 +174,7 @@ def run_pipeline(persist: bool = True) -> dict:
     else:
         selected, sel_method = select.select(fresh, max_items=MAX_ITEMS)
         sum_method = summarize.summarize(selected)
-    _tg, markdown, stats = render.render_briefing(selected, failed_sources=failed, quiet=quiet)
+    markdown, stats = render.render_briefing(selected, failed_sources=failed, quiet=quiet)
     ir = render.render_ir(selected, failed_sources=failed, quiet=quiet)
     brief_path, ir_path = _deliver(ir, markdown, selected, persist=persist)
     out = {
@@ -356,7 +356,7 @@ def run_finalize(persist: bool = True) -> dict:
     candidates, failed, quiet = _load_candidates()
     if quiet and not candidates:
         # 조용한 날: 0건이지만 정상 브리핑(degraded 아님). selection.json은 볼 것이 없다.
-        _tg, markdown, stats = render.render_briefing([], failed_sources=failed, quiet=True)
+        markdown, stats = render.render_briefing([], failed_sources=failed, quiet=True)
         ir = render.render_ir([], failed_sources=failed, quiet=True)
         brief_path, ir_path = _deliver(ir, markdown, [], persist=persist)
         return {"mode": "finalize", "selection": "quiet", "quiet": True,
@@ -373,7 +373,7 @@ def run_finalize(persist: bool = True) -> dict:
         summarize.summarize(selected)
         method = f"autonomous:{sel_method}"
 
-    _tg, markdown, stats = render.render_briefing(
+    markdown, stats = render.render_briefing(
         selected, failed_sources=failed, events=meta["events"],
         top_insight=meta["top_insight"], whats_changed=meta["whats_changed"],
         themes=meta["themes"])
