@@ -16,10 +16,6 @@ from typing import Optional
 from . import config, http
 
 
-class LLMUnavailable(Exception):
-    pass
-
-
 def available() -> bool:
     return bool(config.ANTHROPIC_API_KEY)
 

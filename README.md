@@ -117,7 +117,7 @@ NewsData.io는 무료 200크레딧/일 중 **요청 3회·약 30건**만 쓰도�
 
 ## 두 가지 실행 방식
 
-**① 자율 일체형 (GitHub Actions / API 키 경로)** — 한 프로세스가 수집~발송을 모두 수행하며,
+**① 자율 일체형 (GitHub Actions / API 키 경로)** — 한 프로세스가 수집~아카이브를 모두 수행하며,
 선별·요약 LLM 단계는 `ANTHROPIC_API_KEY`로 API를 호출합니다.
 
 **② 하이브리드 (Claude 예약 세션 / 구독 모델)** — 신뢰성이 필요한 부분은 파이썬이 결정론적으로
@@ -128,12 +128,12 @@ NewsData.io는 무료 200크레딧/일 중 **요청 3회·약 30건**만 쓰도�
 pip install -r requirements.txt
 
 # 공통
-python run.py --check       # 설정/시크릿 점검 (발송 안 함)
-python run.py --dry-run     # 브리핑 생성하되 발송·상태기록 안 함
+python run.py --check       # 설정/시크릿 점검
+python run.py --dry-run     # 브리핑 생성하되 파일·상태기록 안 함
 python run.py --fallback    # 결정론적 폴백 강제 실행
 
 # ① 자율 일체형
-python run.py               # 전체 파이프라인 + 발송 (실패 시 자동 폴백)
+python run.py               # 전체 파이프라인 + 아카이브 (실패 시 자동 폴백)
 
 # ② 하이브리드
 python run.py --prepare     # 수집·중복제거 → state/candidates.json
@@ -147,31 +147,21 @@ python run.py --finalize    # 렌더 + 아카이브 (selection 없으면 휴리�
 
 ### 신뢰성 보장 (재점검 반영)
 - **재선별 방지:** `sent_log`는 이름과 달리 재발송이 아니라 **재선별**을 막습니다 — 어제
-  실은 기사를 오늘 다시 고르지 않게 합니다. 발송이 사라진 뒤로는 `persist`만으로 기록되며,
-  예전의 `send and persist` 게이트를 그대로 뒀다면 매일 같은 기사가 올라왔을 것입니다.
+  실은 기사를 오늘 다시 고르지 않게 합니다.
 - **과병합 방지 강화:** 발행 시각이 멀면(≥12h) 병합하지 않으며(시각 근접이 필수 조건), 한국어
   제목의 구별 개체(예: 코스피≠코스닥)도 분리 판정에 사용합니다.
 
 ## 시크릿 설정
-`.env.example`를 참고해 환경변수를 설정합니다. **필수:** `TELEGRAM_BOT_TOKEN`,
-`TELEGRAM_CHAT_ID`. **선택:** `NEWSDATA_API_KEY`, `GUARDIAN_API_KEY`,
+`.env.example`를 참고해 환경변수를 설정합니다. **모두 선택입니다:** `NEWSDATA_API_KEY`, `GUARDIAN_API_KEY`,
 `ANTHROPIC_API_KEY`(+ `ANTHROPIC_MODEL`, 기본 `claude-sonnet-4-6`).
 `ANTHROPIC_API_KEY`가 있으면 1회 선별 + 1회 요약 LLM 단계가 활성화되고, 없으면
-휴리스틱 선별 + 무추론 요약으로 동작합니다(브리핑은 여전히 발송됨).
+휴리스틱 선별 + 무추론 요약으로 동작합니다(브리핑은 여전히 남습니다).
 
-## 스케줄 — 매일 07:30 KST
-`.github/workflows/daily-briefing.yml`이 `cron: "30 22 * * *"`(전날 22:30 UTC =
-당일 07:30 KST)로 실행합니다. 매 실행마다 레포를 새로 클론하고, 끝에
-`state/sent_log.json`·`briefs/{날짜}.md`를 커밋합니다.
-
-**설정 순서**
-1. GitHub 저장소 **Settings → Secrets and variables → Actions**에 위 시크릿 등록.
-2. **Actions → Daily News Briefing → Run workflow**(`workflow_dispatch`)로 즉시 검증
-   (`dry-run`으로 먼저 점검 권장).
-3. 첫 2~3회 실행 로그를 확인하며 다듬기.
-
-> 참고: Claude Code on the web의 예약 세션(Scheduled Session)으로 동일 cron을 걸어
-> `python run.py`를 실행하도록 구성할 수도 있습니다.
+## 스케줄
+- **본 실행:** Miner의 일간 통합 루틴(매일 03:30 KST) A단계가 하이브리드 경로를 돌립니다.
+- **백업:** `.github/workflows/daily-briefing.yml`이 `cron: "0 21 * * *"`(당일 06:00 KST)로
+  확인하고, 그날 `briefs/{날짜}.md`가 이미 있으면 건너뜁니다. 손으로 돌릴 때는
+  **Actions → Daily News Briefing → Run workflow**(`dry-run`으로 먼저 점검)를 씁니다.
 
 ## 테스트
 ```bash

@@ -8,7 +8,7 @@ Sections (per spec):
   · 오늘 주목할 이벤트
 
 Push vs archive: low-confidence or weak-evidence items are archived (kept in the
-markdown file) but NOT pushed to Telegram.
+markdown file) but left out of the page IR.
 
 지표 중심 설계(2026-11-04): 기사마다 ``지표: ust10y, usdkrw`` 줄과 그 바로 아래
 ``분류: central_bank`` 줄이 붙고(키는 Miner briefing/indicators.yaml, 분류는
@@ -207,7 +207,7 @@ def render_briefing(selected: List[Article], *, now: datetime | None = None,
     head_pool = sorted(push_a + push_b + push_c, key=lambda x: x.confidence, reverse=True)[:3]
     headlines = [f"{_CIRCLED[i]} {_esc(a.one_liner or a.title)}" for i, a in enumerate(head_pool)]
 
-    tg: List[str] = [f"📅 <b>오늘의 뉴스 브리핑</b>", _esc(date_str), ""]
+    tg: List[str] = ["📅 <b>오늘의 뉴스 브리핑</b>", _esc(date_str), ""]
     if quiet:
         tg += [f"📭 {_esc(QUIET_LINE)}", ""]
 

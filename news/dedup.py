@@ -19,7 +19,6 @@ as "관련 보도" (related) on the representative.
 from __future__ import annotations
 
 import re
-from datetime import timedelta
 from typing import List, Optional
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 

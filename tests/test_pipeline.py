@@ -14,7 +14,7 @@ import pytest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from news.model import Article, SOURCE_A, SOURCE_B, SOURCE_C
-from news import normalize, prefilter, dedup, select, render
+from news import prefilter, dedup, select, render
 
 
 def _a(title, url, **kw):
@@ -215,7 +215,7 @@ def test_related_no_self_reference():
 def test_deliver_writes_both_archives(isolated_paths):
     # md feeds invest-wiki ingest, json feeds the report page. Both, every day.
     import json as _json
-    from news import pipeline, config
+    from news import pipeline
     art = _a("뉴스", "https://n.com/1", confidence=0.8)
     art.canonical_url = "https://n.com/1"
     ir = render.render_ir([art])

@@ -20,8 +20,6 @@
 2. **환경변수(=시크릿) 등록** — claude.ai/code 에서 환경 설정 열기(클라우드 아이콘 → 환경 선택 →
    설정 아이콘). `.env` 형식, 한 줄에 `KEY=value`, **따옴표 금지**:
    ```
-   TELEGRAM_BOT_TOKEN=123456:abc...
-   TELEGRAM_CHAT_ID=숫자형_chat_id
    NEWSDATA_API_KEY=선택
    GUARDIAN_API_KEY=선택
    ```
@@ -33,7 +31,6 @@
    news.google.com
    newsdata.io
    content.guardianapis.com
-   api.telegram.org
    www.coindesk.com
    cointelegraph.com
    decrypt.co
@@ -103,7 +100,7 @@
 ```
 
 ## 백업 스케줄러
-`.github/workflows/daily-briefing.yml`(cron `30 22 * * *` UTC = 07:30 KST)은 자율 일체형 경로의
+`.github/workflows/daily-briefing.yml`(cron `0 21 * * *` UTC = 06:00 KST)은 자율 일체형 경로의
 백업이다. 루틴과 동시에 켜도 `sent_log` 덕분에 중복 발송은 안 되지만, 혼선을 피하려면 하나만 활성화
 권장(루틴을 주로 쓰면 Actions는 비활성화).
 ```
