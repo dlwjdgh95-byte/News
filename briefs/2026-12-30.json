@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "date": "2026-12-30",
+  "slot": "am",
+  "generated_at": "2026-12-30T03:33:42.523900+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [],
+  "items": [
+    {
+      "title": "호르무즈 해협·페르시아만서 유조선 4척 잇단 피격…미군, 이란 해상 드론 타격",
+      "source": "VOA 한국어 홈페이지",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PZnRIMFNaLXdNWWVXdlREWjNmQWxTSVRzb2RWWGlTUXMtZDByMnV3dHYyd1VHWWk1U0J4T0tzeFNLSmp2ZjhndUVNYUNLQmtMQXdNd1dfbnJsb0nSAV5BVV95cUxOWGU1MHJHTUZqOHJHOW5WYTNPeFZ5MXN2SUxKVndGYkg1QmZqS2pzTjk4OXgzVjVRRDVERE5FUWZPZWRiMEx0aklfZG1FOFNVTGJrUUN4anNxUlVrOGhR?oc=5",
+      "one_liner": "호르무즈 해협과 페르시아만에서 유조선 4척이 잇따라 공격받았고, 미군은 기뢰 부설 시도가 의심되는 이란 해상 드론을 파괴했다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "호르무즈 해협·페르시아만 ‘유조선 4척’ 잇단 피격…미군, 이란 해상 드론 타격 - VOA 한국어 홈페이지"
+    },
+    {
+      "title": "코스피, 쿠바 공습에도 상승 마감",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fVU1FR3RtQkl5WjBiYko1eXBCU0xSbElRMU9fem5mOWswODdKMHhRNWtfSjFMOHU1X2toZkZNUHVIdk1TNkVhU1k0VHJCUmVRN2NBckxGNTV1SXZTR0NiOFhOM09nNVk?oc=5",
+      "one_liner": "코스피가 쿠바 공습 소식과 배당락에도 올라 5238로 마감했고, 신재생·2차전지가 급등했다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "kospi"
+      ],
+      "category": "data",
+      "original_title": "코스피, 쿠바 공습에도 상승 마감…“향후 미·중 관계가 변수” - 한겨레"
+    },
+    {
+      "title": "미 국채 금리 상승에 비트코인 4만5000달러 하락 위험 (원문: Bitcoin faces $45K downside risk as US Treasury yields climb)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "지정학 불확실성과 통화정책 우려로 장기 국채 금리가 움직이면서 비트코인이 4만5000달러 쪽으로 내려갈 수 있다는 분석이 나왔다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "ust10y"
+      ],
+      "category": "data",
+      "original_title": "Bitcoin faces $45K downside risk as US Treasury yields climb"
+    },
+    {
+      "title": "미국 비트코인 현물 ETF, 3거래일간 4억4900만달러 순유입",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIcHcxVklsck9YREplZVpfOFpQOWlGc0N3NXZ0Umg2YnNHSlZ4NGVQQWluMDZPTzJub29QbV82dkZ0OEwxdk40TlE5RkJHWENQ?oc=5",
+      "one_liner": "미국 비트코인 현물 ETF에 3거래일 동안 4억4900만달러가 순유입됐고, 블랙록과 피델리티에 자금이 쏠렸다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "美 비트코인 현물 ETF, 3거래일간 4억4900만달러 순유입…블랙록·피델리티 쏠림 뚜렷 - 블루밍비트"
+    },
+    {
+      "title": "비트마인, 이더리움 매수 76주 만에 중단…자사주 매입·수익률로 무게 이동 (원문: Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks)",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+      "one_liner": "비트마인이 스스로 정한 이더리움 공급량 5% 상한에 닿아 76주 연속 매수를 끝냈다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks"
+    },
+    {
+      "title": "비트코인, 5만달러 안착 실패 후 4만8000달러선 일시 반납",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10V2VfVnlMNWk3VmI2a3lOdGd4ZklqQ3JYUDRFLW43bkx5OVJGZVZEaG80Z1JEWU9CUTRjdVNsVm9OVFgwS0RIZC1OdDFqellO?oc=5",
+      "one_liner": "비트코인이 5만달러 안착에 실패한 뒤 약세를 보이며 한때 4만8000달러 아래로 내려갔다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인, 4만8000달러선 일시 반납…5만달러 안착 실패 후 약세 - 블루밍비트"
+    },
+    {
+      "title": "금·은, 미국 금리 우려와 달러 강세 속 박스권 전망 (원문: Gold, silver likely to remain range-bound amid US rate concerns, firm dollar: Report)",
+      "source": "dtnext",
+      "url": "https://www.dtnext.in/news/business/gold-silver-likely-to-remain-range-bound-amid-us-rate-concerns-firm-dollar-report",
+      "one_liner": "금과 은 가격이 단기에 박스권에 머물며 뚜렷한 상향 돌파 없이 2027년을 맞을 것이라는 보고서가 나왔다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [
+        "gold",
+        "dxy"
+      ],
+      "category": "data",
+      "original_title": "Gold, silver likely to remain range-bound amid US rate concerns, firm dollar: Report"
+    },
+    {
+      "title": "비트코인 25% 반등에도 실현 시가총액 6.6% 감소",
+      "source": "위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfaWFpVUZRakxNX1IxemJZWWpMOTY1d056UkVKSUVrSHJtYVhPMzdEc3NldGNMeEZmbFhPdUJVeU9yVGk4Z2JESTVWQUxyc295MENLN1N3?oc=5",
+      "one_liner": "비트코인이 25% 반등했는데도 실현 시가총액은 6.6% 줄어 2020년 이후 가장 빠른 감소를 보였다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 25% 반등에도 실현 시가총액 6.6% 감소…2020년 이후 가장 빠르다 - 위키트리"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
