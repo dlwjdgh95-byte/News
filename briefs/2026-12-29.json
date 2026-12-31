@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "date": "2026-12-29",
+  "slot": "am",
+  "generated_at": "2026-12-29T03:33:30.427449+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [
+    "코인베이스 비트코인 양자 보안 100% 목표일(1/19)"
+  ],
+  "items": [
+    {
+      "title": "美 쿠바 공습에 증시 눌리는 가운데 비트코인 4만8,500달러 부근 유지 (원문: Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "미국의 쿠바 공습이 증시를 누르는 가운데 비트코인은 4만8,500달러 부근을 지켰고, 달러는 21개월 만의 최고 수준 근처에 머물렀다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "dxy"
+      ],
+      "category": "data",
+      "original_title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks"
+    },
+    {
+      "title": "마운트곡스 지갑, 비트코인 16억6,000만 달러어치 이동 (원문: Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash)",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+      "one_liner": "아캄에 따르면 마운트곡스 연계 지갑이 일요일 늦게 약 3만4,358 BTC를 표식 없는 새 주소들로 옮겼다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash"
+    },
+    {
+      "title": "스트래티지, 3억 달러 조달하고도 비트코인 매입은 0개 (원문: Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin)",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+      "one_liner": "스트래티지가 지난주 보통주를 팔아 3억 달러를 조달했지만 비트코인은 사지 않았다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin"
+    },
+    {
+      "title": "트럼프 \"3차 세계대전 부를 수도\"…반도체 수출통제법 서명 거부",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3MUhuajdrSWU2dlM5bzlkbllwSVY3dzFWMy1QLTFHc3laME93U3ZmclNaZkh6UW0ydk9CenAzS3RIZkFpVDdPQl93dERKc0stblFiWVQ2WGpDaGNGQ3dLX2prek1lUWJDVDFHNmNnQQ?oc=5",
+      "one_liner": "트럼프 대통령이 3차 세계대전을 부를 수 있다며 반도체 수출통제법 서명을 거부했다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "data",
+      "original_title": "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부 - 한겨레"
+    },
+    {
+      "title": "인도 증시, 아시아 약세·고유가·연말 변동성 속 보합 출발 (원문: Indian stock markets open flat amid weak Asian cues, elevated crude prices and year-end volatility)",
+      "source": "hongkongherald",
+      "url": "http://www.hongkongherald.com/news/279528972/indian-stock-markets-open-flat-amid-weak-asian-cues-elevated-crude-prices-and-year-end-volatility",
+      "one_liner": "인도 증시가 28일 아시아 증시 약세와 높은 원유 가격, 연말 변동성 속에 보합으로 출발했다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "data",
+      "original_title": "Indian stock markets open flat amid weak Asian cues, elevated crude prices and year-end volatility"
+    },
+    {
+      "title": "2026년 비트코인 채굴 난이도 사상 첫 연간 하락 기록",
+      "source": "IDNFinancials",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQdnYzSEZPLVAxcG5LZ0xNbkhYUE8yUlk3UkZyV3NEM3hhWDluTVI4OTZjVUF2R3FmOWJHakI1dmJGcE5qaG5jcjZKT21wb0pjcDJMY2FQWHJfd2xVTXY5Um9pd2hsYlJ6MVV0OFBFejd0OUFheFFfUU95R05FOWZVb2JjLTdmYllQOENBSVVGYktJMzF0VVB3d2d3R1Y4enBxVnQycVFrOXA4RnRZbWtBbUFNZ2lBMHZHaGo3X2dIbjVsMVNnN2FTNzdvVlA4Y2dBaW1NZXZfWHZ4bzAzdWNZbF9jRlZYc2VGRHpCbjBYd1ZfeXZGUXJBYjBmanNMbU1tM3dEUW1GaFFhMUQyX2syOXRGZTRJTlVrYXd4ZzhGdXc2dWM4cWpneGIxNWZxYnE4cExlLWpMRjh3bk5sLV81eTc3OEtxOXpNNEhEbC1sUElSUzVDSDZr?oc=5",
+      "one_liner": "비트코인 채굴 난이도가 2026년에 사상 처음으로 연간 기준 하락을 기록했다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "2026년 비트코인 채굴 난이도 사상 첫 연간 하락 기록 - IDNFinancials"
+    },
+    {
+      "title": "양자컴퓨터 위협에 가상자산 업계 대응 가속…비트코인·이더리움 보안 전환 본격화",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82MlVRXzU3aGNVWm45RmFnalNlNUFVQ3o5ZTlUUGdIVEdpNy1VRTNuY3VkU2dIdHFvSENHWllxNUdFVzlzOXY5N3ktbHg2enFj?oc=5",
+      "one_liner": "양자컴퓨터 위협에 대응해 비트코인·이더리움의 보안 전환 움직임이 본격화하고 있다고 보도됐다.",
+      "why_it_matters": "",
+      "confidence": 0.6,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "양자컴퓨터 위협에 가상자산 업계 대응 가속…비트코인·이더리움 보안 전환 본격화 - 블루밍비트"
+    },
+    {
+      "title": "비트코인 내년 8만달러 전망…양자 위협·긴축 변수",
+      "source": "블록미디어",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZbTFnazAzYXFYclJjQjNNSWt5TjJ4aUE2ajBsOFVHU18wLXhVOWhxWVhMM2tIT3lwVFZqVnJGdEhUdlRzN2VoSW54Qi1kb2dWOGExc09RN0c?oc=5",
+      "one_liner": "비트코인이 내년 8만 달러에 이를 것이라는 전망이 나왔고, 변수로 양자 위협과 긴축이 꼽혔다.",
+      "why_it_matters": "",
+      "confidence": 0.5,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 내년 8만달러 전망…양자 위협·긴축 변수 - 블록미디어",
+      "flags": [
+        "unsourced-claim"
+      ]
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
