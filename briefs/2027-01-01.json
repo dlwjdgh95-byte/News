@@ -1,0 +1,117 @@
+{
+  "schema": 2,
+  "date": "2027-01-01",
+  "slot": "am",
+  "generated_at": "2027-01-01T03:33:29.252231+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [],
+  "items": [
+    {
+      "title": "트럼프, 구리 15% 관세 승인·이란 공습 검토…채권시장 급락에 비트코인도 타격 (원문: 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes)",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+      "one_liner": "트럼프 대통령이 구리 수입품에 15% 관세를 승인하고 이란 대규모 군사 공격을 검토한다는 보도 속에 채권시장이 급락했고 비트코인도 타격을 받았다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "ust10y",
+        "copper"
+      ],
+      "category": "policy",
+      "original_title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes"
+    },
+    {
+      "title": "트럼프, 이란 공격 재개 검토 보도…유가 5% 급등, 금리 인상 우려",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OdDBrUnNLNkNLcDdIQVlqN0lUcGxPSm5zNmlidUNnZnRjSWJINURtOVE2cGRCVkJBMUdoNm50b3hsdnRJVnhpcGprYm5mbGdqQVc3TWNaM0tIdw?oc=5",
+      "one_liner": "트럼프 대통령이 이란 대규모 공격 재개를 검토한다는 보도에 유가가 5% 급등하고 금리 인상 우려가 커졌으며, 트럼프는 공격 여부를 아직 결정하지 않았다고 밝혔다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "fomc_hike",
+        "wti",
+        "brent"
+      ],
+      "category": "central_bank",
+      "original_title": "트럼프 이란 다시 때리나…유가 5% 폭등, 금리인상 공포 - 한국경제"
+    },
+    {
+      "title": "호르무즈 해협 유조선 잇단 피격…미군, 기뢰부설 의심 이란 드론 격파",
+      "source": "해사신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jUmZjeVhtMW5LNVN2QmVTX0o3S1F5UUp6OEhWaTdzWG1aZ1pqcXU4bEpDemZlYjZxUEQ0X1ZEcmFQY2xBZFN2T3RxOXVaM25SZDhLdjVtUnZ4ZWJkbVpZTVB0Q3BwWUpfQjJB?oc=5",
+      "one_liner": "호르무즈 해협에서 유조선이 잇따라 피격됐고, 미군은 기뢰를 부설하는 것으로 의심되는 이란 드론을 격파했다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "호르무즈 해협 유조선 잇단 피격…미군, 이란 기뢰부설 의심 드론 격파 - 해사신문"
+    },
+    {
+      "title": "후티의 사우디 추가 공격에 WTI 79달러 상회 (원문: WTI rises above $79.00 on fresh Houthi strikes in Saudi Arabia)",
+      "source": "fxstreet",
+      "url": "https://www.fxstreet.com/news/wti-rises-above-7000-on-fresh-houthi-strikes-in-saudi-arabia-202612310631",
+      "one_liner": "후티 반군이 사우디아라비아를 새로 공격하면서 WTI가 유럽장 초반 79.10달러 부근에서 거래됐다.",
+      "why_it_matters": "",
+      "confidence": 0.8,
+      "indicators": [
+        "wti"
+      ],
+      "category": "geopolitics",
+      "original_title": "WTI rises above $79.00 on fresh Houthi strikes in Saudi Arabia"
+    },
+    {
+      "title": "이더리움 연구자, 프라이버시 프로토콜 자금 인출 촉구…5억 달러 위험 경고 (원문: Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "저스틴 드레이크가 BN254 타원곡선에 의존하는 풀이 며칠 또는 몇 주 안에 털릴 수 있다며 자금 인출을 촉구했다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk"
+    },
+    {
+      "title": "2026년 마지막 거래일 미 증시 하락…비트코인 5만 달러 공방 (원문: Bitcoin battles for $50K as US stocks fall in last 2026 trading session)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "미국 증시가 2026년 마지막 거래일에 하락한 가운데 비트코인은 5만 달러선을 두고 공방을 벌였다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [],
+      "category": "data",
+      "original_title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session"
+    },
+    {
+      "title": "비트코인 현물 ETF 12월 순유출 15억 달러…11월 62억 달러의 4분의 1",
+      "source": "위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QY0FvUk9rcTBKRzdEYXRNeEdHQUxjWkFocTB0cEZjNHMyTVBKYndxZDhRWFRHcVhvNm1XcElMcjBNa1pUSkJMWF9oUS1RdXRFQkpMWjlB?oc=5",
+      "one_liner": "비트코인 현물 ETF의 12월 순유출이 15억 달러로, 11월 62억 달러의 4분의 1 수준으로 줄었다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "비트코인 현물 ETF, 12월 순유출 15억 달러로 급감…11월 62억 달러의 4분의 1 - 위키트리"
+    },
+    {
+      "title": "코스피 5200선에서 한 해 마감…5140~5400은 내년 기준 PBR 0.85~1배 (원문: 내년 코스피 7000 회복 기대…반도체·전력·건설·로봇 주목하라)",
+      "source": "newsis",
+      "url": "https://www.newsis.com/view/NISX20261231_0003930655",
+      "one_liner": "배당락일 반등으로 코스피가 5200선에서 2026년을 마쳤고, 5140~5400 구간은 내년 기준 PBR 0.85~1배의 바닥권이라는 분석이 나왔다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [
+        "kospi"
+      ],
+      "category": "central_bank",
+      "original_title": "내년 코스피 7000 회복 기대…반도체·전력·건설·로봇 주목하라"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
