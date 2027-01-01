@@ -1,0 +1,115 @@
+{
+  "schema": 2,
+  "date": "2027-01-02",
+  "slot": "am",
+  "generated_at": "2027-01-02T03:33:45.162101+09:00",
+  "top_insight": [],
+  "whats_changed": [],
+  "themes": [],
+  "market_mood": "감성 데이터 없음 (제목·요약 기준 참고)",
+  "events": [],
+  "items": [
+    {
+      "title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dzVab2ZrbWNEdUdyY3BkV3ZUX1owYmppZjBXZ3VIcl9zVUpISmJwQmRsOEdoY0xlZWFWSFUySWRqSDVjVlREdnVMNXI3bkZRcWRKZWl1R2x6QQ?oc=5",
+      "one_liner": "한국의 작년 수출이 역대 최대인 1조1931억달러로 집계돼 사상 첫 세계 4위를 눈앞에 뒀고, 반도체가 수출을 떠받쳤다.",
+      "why_it_matters": "",
+      "confidence": 0.85,
+      "indicators": [
+        "kr_exports"
+      ],
+      "category": "data",
+      "original_title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞 - 한국경제"
+    },
+    {
+      "title": "'연말 산타랠리 없었다'…뉴욕증시 나흘 연속 하락",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ycVdQZGVmdUVJckg2d0tCdUdNZGQyd2xOQlNqWnAzN0Zjbzl2TVBnYWFBSjVlbXRoUWpkWVJ4UWs5V1VOYnlCR3F2V2NMbnBjMVpBOGlwbEhnaElvMXRRNjJEeTdZMTQ?oc=5",
+      "one_liner": "뉴욕증시가 2026년 마지막 거래일까지 나흘 연속 하락 마감해 연말 산타랠리가 나타나지 않았다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "vix"
+      ],
+      "category": "central_bank",
+      "original_title": "’연말 산타랠리 없었다’…뉴욕증시 나흘 연속 하락 - 연합뉴스TV"
+    },
+    {
+      "title": "사우디 주도 연합군 \"후티 반군, 홍해 남부에 기뢰 부설 시작\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iN09KQmQ3V2poSmJkYkstTjdUbzFyVGdURVczRlVqNTVhRkU5eFJEOGtEVktERjQ1VkdRZjNOdkdXS29JdDA3YnIzQlNfLTMzMkxnekxOWGhMdmfSAWBBVV95cUxQb200cDQxTmJ1ZVNQUWw1WWQwLWthZDRiaU1ISDYwVWlsSm5aWmcwZ0xaRG1zb01fZnhmdGxuQWo5b3NVQm9mR0Z6d3YzelVpQXpCbnZSYWd4RFQzZXYySzY?oc=5",
+      "one_liner": "사우디 주도 연합군이 후티 반군의 홍해 남부 기뢰 부설 시작을 주장했고, 후티는 사우디 기반시설을 잇달아 공격했다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "사우디 주도 연합군 \"후티 반군, 홍해 남부에 기뢰 부설 시작\" - 연합뉴스"
+    },
+    {
+      "title": "트럼프 \"이란이 말썽\", 이스라엘 전투기 중무장…전운 고조",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xalJBeGI3Tlk0TUNoTEtweXNlejNzb0h1UV93Q1VIU2FhYjdYZkZwRklReUNGaWt2eUJoTk9pcEFmeVY5M3p0SXRlOWs0dTh3Qkk4di1USkFkSnhLMkVUcWpQTXRHdjYwMjFpRUNyc3YxOEk?oc=5",
+      "one_liner": "트럼프의 이란 비난과 이스라엘의 무장 강화로 긴장이 높아졌으나, 트럼프는 임박한 이란 공격은 없다고 했고 이란은 역내회담을 추진한다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [
+        "wti",
+        "brent"
+      ],
+      "category": "geopolitics",
+      "original_title": "트럼프 “이란이 말썽”, 이스라엘 전투기 중무장…전운 고조 - 한겨레"
+    },
+    {
+      "title": "트럼프, 미국에 車공장 신·증설하는 기업에 '10% 우대관세'",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tVl9ENG91STEyX0I2R2tpOV96X3hUX0RodFlyb0ZNTW52NjRHaGowR0N6TXc5WVk2N3FQSXdrYXhhZ1hoYVBIa2swejRKRTZtNS1OQUs2QUdReVNPUzFXbjQwQTlSaFU?oc=5",
+      "one_liner": "트럼프가 미국에 자동차 공장을 신·증설하는 기업에 10% 우대관세를 적용하기로 했고, 미국은 캐나다산 자동차에 35% 관세를 발표했다.",
+      "why_it_matters": "",
+      "confidence": 0.75,
+      "indicators": [
+        "kr_exports"
+      ],
+      "category": "policy",
+      "original_title": "트럼프, 미국에 車공장 신·증설하는 기업에 ’10% 우대관세’ - 연합뉴스TV"
+    },
+    {
+      "title": "미국 비트코인 ETF, 첫 연간 순유출…73억 달러 빠져나가 (원문: US Bitcoin ETFs post first annual net outflows as investors pull $7.3B)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "미국 현물 비트코인 ETF가 2026년 마지막 거래 주에 1억5590만달러를 모았지만 연간으로는 73억달러가 빠져 첫 연간 순유출을 기록했다.",
+      "why_it_matters": "",
+      "confidence": 0.85,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B"
+    },
+    {
+      "title": "스트래티지, 지난해 전 세계 채굴량보다 많은 비트코인 매집…평가손실은 30조원",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tTkstVHpOUnRSU092REY1NUc2YlBuTU5HTTZfWU9oWmtMZWRIVi14LU9tVTVoVmxfRFBJOUVPX1prY0ZhMWFLQlpudy1QLTNr?oc=5",
+      "one_liner": "스트래티지가 지난해 전 세계 채굴량보다 많은 비트코인을 사들였고 평가손실은 30조원에 이른다.",
+      "why_it_matters": "",
+      "confidence": 0.65,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "스트래티지, 지난해 전 세계 채굴량보다 많은 비트코인 매집…평가손실은 30조원 - 블루밍비트"
+    },
+    {
+      "title": "비트코인 채굴 난이도, 첫 연간 하락…AI가 업계 재편 (원문: Bitcoin mining difficulty posts first annual decline as AI reshapes the industry)",
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "one_liner": "비트코인 채굴 난이도가 처음으로 연간 하락해 남은 채굴자의 부담은 줄었지만, 장기 AI 계약이 회복을 어렵게 할 수 있다는 분석이다.",
+      "why_it_matters": "",
+      "confidence": 0.7,
+      "indicators": [],
+      "category": "holding",
+      "original_title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry"
+    }
+  ],
+  "archived_count": 0,
+  "failed_sources": []
+}
