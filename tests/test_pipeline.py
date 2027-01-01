@@ -14,7 +14,7 @@ import pytest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from news.model import Article, SOURCE_A, SOURCE_B, SOURCE_C
-from news import normalize, prefilter, dedup, select, render
+from news import prefilter, dedup, select, render
 
 
 def _a(title, url, **kw):
@@ -114,10 +114,10 @@ def test_render_push_archive_split():
     high.evidence = "원문 인용"
     low = _a("불확실 뉴스", "https://l.com/2", confidence=0.3)
     low.one_liner = "저신뢰 요약"
-    tg, md, stats = render.render_briefing([high, low])
-    assert "중요 뉴스" in tg
-    assert "불확실 뉴스" not in tg  # archived, not pushed
-    assert "불확실 뉴스" in md      # but present in archive
+    md, stats = render.render_briefing([high, low])
+    pushed, archive = md.split("## 아카이브")
+    assert "중요 뉴스" in pushed
+    assert "불확실 뉴스" not in pushed and "불확실 뉴스" in archive
     assert stats["pushed"] == 1 and stats["archived"] == 1
 
 
@@ -215,7 +215,7 @@ def test_related_no_self_reference():
 def test_deliver_writes_both_archives(isolated_paths):
     # md feeds invest-wiki ingest, json feeds the report page. Both, every day.
     import json as _json
-    from news import pipeline, config
+    from news import pipeline
     art = _a("뉴스", "https://n.com/1", confidence=0.8)
     art.canonical_url = "https://n.com/1"
     ir = render.render_ir([art])
@@ -303,10 +303,10 @@ def test_events_from_agent_list():
     # Agent-supplied events take priority and render verbatim.
     a = _a("아무 뉴스", "https://n.com/e1", confidence=0.8)
     a.one_liner = "요약"; a.evidence = "근거"
-    tg, md, stats = render.render_briefing(
+    md, stats = render.render_briefing(
         [a], events=["美 5월 CPI 발표", "FOMC 회의"])
-    assert "오늘 주목할 이벤트" in tg
-    assert "· 美 5월 CPI 발표" in tg and "· FOMC 회의" in tg
+    assert "오늘 주목할 이벤트" in md
+    assert "· 美 5월 CPI 발표" in md and "· FOMC 회의" in md
 
 
 def test_events_deterministic_fallback():
@@ -315,45 +315,45 @@ def test_events_deterministic_fallback():
     a.one_liner = "요약"; a.evidence = "근거"
     b = _a("코스피 어제 2% 상승 마감", "https://n.com/e3", confidence=0.8)
     b.one_liner = "요약"; b.evidence = "근거"
-    tg, md, stats = render.render_briefing([a, b])  # events=None
-    assert "· 삼성전자 2분기 실적 발표 예정" in tg
-    assert "어제 2% 상승" not in tg.split("주목할 이벤트")[1]  # past news not an event
+    md, stats = render.render_briefing([a, b])  # events=None
+    assert "· 삼성전자 2분기 실적 발표 예정" in md
+    assert "어제 2% 상승" not in md.split("주목할 이벤트")[1]  # past news not an event
 
 
 def test_events_empty_placeholder():
     a = _a("특별한 일정 없는 뉴스", "https://n.com/e4", confidence=0.8)
     a.one_liner = "요약"; a.evidence = "근거"
-    tg, md, stats = render.render_briefing([a])
-    assert "예정된 주요 일정이 식별되지 않았습니다" in tg
+    md, stats = render.render_briefing([a])
+    assert "예정된 주요 일정이 식별되지 않았습니다" in md
 
 
 def test_insight_sections_render():
     a = _a("경제 뉴스", "https://n.com/i1", source_tag=SOURCE_B, confidence=0.8)
     a.one_liner = "요약"; a.evidence = "근거"
-    tg, md, stats = render.render_briefing(
+    md, stats = render.render_briefing(
         [a],
         top_insight=["금리 동결 + 유가 급등 → 물가 재점화 우려", "증시 상단 제한"],
         whats_changed=["비트코인 어제 6.2만 → 오늘 6.0만"],
         themes=["통화정책 — 동결 장기화", "에너지 — 유가 변동성"])
-    assert "오늘의 관전 포인트" in tg
-    assert "· 금리 동결 + 유가 급등 → 물가 재점화 우려" in tg
-    assert "어제 대비 달라진 점" in tg and "비트코인 어제 6.2만" in tg
-    assert "핵심 테마" in tg and "통화정책 — 동결 장기화" in tg
+    assert "오늘의 관전 포인트" in md
+    assert "· 금리 동결 + 유가 급등 → 물가 재점화 우려" in md
+    assert "어제 대비 달라진 점" in md and "비트코인 어제 6.2만" in md
+    assert "핵심 테마" in md and "통화정책 — 동결 장기화" in md
 
 
 def test_implications_render():
     a = _a("삼성전자 실적", "https://n.com/i2", source_tag=SOURCE_B, confidence=0.8)
     a.one_liner = "요약"; a.why_it_matters = "반도체 가늠자"; a.evidence = "근거"
     a.implications = "장비주·소부장에 파급, 잠정실적일 주가 변동 주시"
-    tg, md, stats = render.render_briefing([a])
-    assert "▸ 함의: 장비주·소부장에 파급" in tg
+    md, stats = render.render_briefing([a])
+    assert "▸ 함의: 장비주·소부장에 파급" in md
 
 
 def test_insight_absent_when_not_provided():
     a = _a("뉴스", "https://n.com/i3", confidence=0.8)
     a.one_liner = "요약"; a.evidence = "근거"
-    tg, md, stats = render.render_briefing([a])
-    assert "관전 포인트" not in tg and "핵심 테마" not in tg
+    md, stats = render.render_briefing([a])
+    assert "관전 포인트" not in md and "핵심 테마" not in md
 
 
 # --- Token-diet regression tests -------------------------------------------
@@ -435,3 +435,17 @@ if __name__ == "__main__":
         print(f"PASS {fn.__name__}")
         passed += 1
     print(f"\n{passed}/{len(fns)} tests passed")
+
+
+def test_strip_html_decodes_every_entity():
+    from news.normalize import strip_html
+    assert strip_html('<p>AT&amp;T&nbsp;&#8216;실적&#8217;</p>\n<b>S&amp;P&hellip;</b>') == "AT&T ‘실적’ S&P…"
+    assert strip_html("x?a=1&copy=2&section=3") == "x?a=1&copy=2&section=3"
+    assert strip_html(None) == ""
+
+
+def test_markdown_keeps_special_characters_as_written():
+    a = _a('S&P 500 <급락> "공포"', "https://h.com/1?a=1&b=2", confidence=0.8)
+    a.one_liner = "R&D <축소>"
+    md, _ = render.render_briefing([a])
+    assert '**1. [S&P 500 <급락> "공포"](https://h.com/1?a=1&b=2)**\nR&D <축소>' in md

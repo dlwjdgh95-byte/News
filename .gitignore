@@ -16,4 +16,3 @@ venv/
 
 # Local secrets — NEVER commit real secrets.
 .env
-telegram_preview.html

@@ -121,8 +121,7 @@ def run_fallback(sent_log: Optional[dict] = None) -> tuple[str, List[Article]]:
     """Build the fallback briefing. Returns (message, articles).
 
     The articles come back alongside the message because the report page needs
-    them structured — it can't parse the HTML string the Telegram path used to
-    consume. Nothing is delivered here any more; the caller archives both forms.
+    them structured. Nothing is delivered here; the caller archives both forms.
 
     ``sent_log`` (if given) drops items already selected previously, so a
     fallback after a successful prior run does not resurface stale headlines."""

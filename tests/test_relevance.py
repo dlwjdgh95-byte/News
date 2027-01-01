@@ -772,13 +772,13 @@ def test_md_carries_category_marker_after_indicator_line(hybrid_paths):
 def test_empty_section_text_distinguishes_nothing_relevant_from_archived():
     econ = _a("환율 1,450원 돌파", source_tag=SOURCE_B, confidence=0.9)
     econ.one_liner, econ.evidence = "환율 상승", "근거"
-    _tg, md, _ = render.render_briefing([econ])
+    md, _ = render.render_briefing([econ])
     world = md.split("**🌐 시사·국제**")[1].split("**🪙")[0]
     assert "· 관련 기사 없음" in world and "발송 기준" not in world
 
     weak = _a("이란 공습에 유가 급등", source_tag=SOURCE_A, confidence=0.2)
     weak.one_liner = "유가 급등"
-    _tg, md, _ = render.render_briefing([econ, weak])
+    md, _ = render.render_briefing([econ, weak])
     world = md.split("**🌐 시사·국제**")[1].split("**🪙")[0]
     assert "발송 기준(신뢰도) 미달 — 아카이브 참고" in world
 
@@ -794,7 +794,7 @@ def test_heuristic_non_korean_article_does_not_repeat_title():
     ko = _a("국제유가 급등", language="ko")
     summarize._heuristic_one(ko)
     assert ko.one_liner == "국제유가 급등"
-    _tg, md, _ = render.render_briefing([a])
+    md, _ = render.render_briefing([a])
     block = md.split("**🌐 시사·국제**")[1].split("**🪙")[0]   # 기사 블록(헤드라인 3줄 제외)
     assert block.count("Oil jumps as Iran tensions flare") == 1
 

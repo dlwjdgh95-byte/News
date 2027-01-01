@@ -2,10 +2,9 @@
 
 > [!NOTE]
 > 이 브리핑 파이프라인은 현재 **Miner 레포의 통합 루틴**(`Miner/invest-wiki/ROUTINE_PROMPT.md`)의
-> A단계로 실행된다 — 브리핑 발송 직후 invest-wiki가 같은 세션에서 브리핑을 ingest하고
-> 종합 브리핑을 이어서 발송한다. 아래는 파이프라인 자체의 절차 정의로 계속 유효하다.
+> A단계로 실행된다(매일 03:30 KST). 루틴 프롬프트는 그 파일 하나뿐이다. 아래는 파이프라인 자체의 절차 정의로 계속 유효하다.
 
-이 문서는 매일 07:30 KST 브리핑을 **Claude 예약 세션(Scheduled Session)**으로 돌릴 때의
+이 문서는 뉴스 브리핑을 **Claude 예약 세션(Scheduled Session)**으로 돌릴 때의
 리드 에이전트 절차를 정의한다. 신뢰성이 필요한 부분(수집·정규화·중복제거·전달·폴백)은 전부
 파이썬이 결정론적으로 처리하고, **단 하나의 "지능" 단계(선별 1회 + 요약 1회)만** 리드 에이전트가
 구독 모델로 수행한다. (스펙의 "구독된 안정적 모델" + "리드 오케스트레이터" 의도를 충족.)
@@ -110,6 +109,15 @@ URL·`key_entities`·confidence·flags 등은 빠지고, 선택은 `id`로만 �
 예약 세션 환경에 필요 시 `NEWSDATA_API_KEY`, `GUARDIAN_API_KEY`를 주입한다. 텔레그램
 시크릿은 이 레포에서 더 이상 쓰지 않는다(발송 제거). 하이브리드에서는 선별·요약을
 **구독 모델(세션 내 추론)**이 하므로 `ANTHROPIC_API_KEY`도 불필요하다.
+
+네트워크를 허용 목록으로 쓰는 환경이면 다음 호스트가 열려 있어야 한다: `news.google.com`,
+`newsdata.io`, `content.guardianapis.com`, `www.coindesk.com`, `cointelegraph.com`, `decrypt.co`.
+
+## 상태 파일
+| 파일 | 무엇 |
+|---|---|
+| `state/sent_log.json` | 이미 고른 기사 URL — 다음 날 다시 고르지 않게 한다 |
+| `state/last_run` | 통합 루틴이 마지막으로 끝낸 슬롯 한 줄(`2026-12-28-am`). 같은 슬롯을 두 번 돌지 않게 루틴이 읽고 쓴다 |
 
 ## 백업 스케줄러
 `/.github/workflows/daily-briefing.yml`은 자율 일체형 경로(`python run.py`)를 실행하는
